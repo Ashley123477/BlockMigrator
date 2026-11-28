@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "id": "city_seared_cobble",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "description": "Dark cobbled stone closest vanilla material/texture to seared cobble.",
+  "rules": [
+    {
+      "to": "minecraft:cobbled_deepslate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:seared_cobble"
+    }
+  ]
+}

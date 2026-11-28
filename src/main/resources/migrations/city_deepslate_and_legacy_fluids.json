@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "id": "city_deepslate_and_legacy_fluids",
+  "version": 1,
+  "required_mods": [
+    "crimeadditions"
+  ],
+  "strict": true,
+  "description": "Approved deepslate ore and exact fluid successors. Fluid levels retained. Does not generalize sewage to other liquids.",
+  "rules": [
+    {
+      "to": "crimeadditions:deepslate_certus_quartz_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "ae2:deepslate_quartz_ore"
+    },
+    {
+      "to": "crimeadditions:hydrochloric_acid",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "ashleyscrimeadditions:hydrochloric_acid"
+    },
+    {
+      "to": "crimeadditions:money_ink",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "ashleyscrimeadditions:money_ink"
+    }
+  ]
+}

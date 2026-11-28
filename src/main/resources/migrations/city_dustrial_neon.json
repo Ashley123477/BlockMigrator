@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "id": "city_dustrial_neon",
+  "version": 1,
+  "required_mods": [
+    "simplylight"
+  ],
+  "strict": true,
+  "description": "Full-cube colored lamps preserve the neon blocks footprint and light; powered-off variant intentionally not selected.",
+  "rules": [
+    {
+      "to": "simplylight:illuminant_orange_block_on",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:orange_neon_light",
+      "properties": {
+        "defaults": {
+          "on": "true"
+        }
+      }
+    },
+    {
+      "to": "simplylight:illuminant_red_block_on",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:red_neon_light",
+      "properties": {
+        "defaults": {
+          "on": "true"
+        }
+      }
+    },
+    {
+      "to": "simplylight:illuminant_yellow_block_on",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:yellow_neon_light",
+      "properties": {
+        "defaults": {
+          "on": "true"
+        }
+      }
+    },
+    {
+      "to": "simplylight:illuminant_pink_block_on",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:pink_neon_light",
+      "properties": {
+        "defaults": {
+          "on": "true"
+        }
+      }
+    },
+    {
+      "to": "simplylight:illuminant_green_block_on",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:green_neon_light",
+      "properties": {
+        "defaults": {
+          "on": "true"
+        }
+      }
+    }
+  ]
+}

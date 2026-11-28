@@ -1,0 +1,1972 @@
+{
+  "format_version": 1,
+  "id": "city_quark_post_legacy_properties",
+  "version": 1,
+  "required_mods": [
+    "quark"
+  ],
+  "strict": true,
+  "description": "Translate legacy chain-only boolean post connections to modern none/chain enum without inventing other_post links.",
+  "rules": [
+    {
+      "to": "quark:acacia_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:acacia_post"
+    },
+    {
+      "to": "quark:acacia_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:acacia_post"
+    },
+    {
+      "to": "quark:azalea_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:azalea_post"
+    },
+    {
+      "to": "quark:azalea_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:azalea_post"
+    },
+    {
+      "to": "quark:birch_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:birch_post"
+    },
+    {
+      "to": "quark:birch_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:birch_post"
+    },
+    {
+      "to": "quark:blossom_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:blossom_post"
+    },
+    {
+      "to": "quark:blossom_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:blossom_post"
+    },
+    {
+      "to": "quark:crimson_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:crimson_post"
+    },
+    {
+      "to": "quark:crimson_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:crimson_post"
+    },
+    {
+      "to": "quark:dark_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:dark_oak_post"
+    },
+    {
+      "to": "quark:dark_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:dark_oak_post"
+    },
+    {
+      "to": "quark:jungle_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:jungle_post"
+    },
+    {
+      "to": "quark:jungle_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:jungle_post"
+    },
+    {
+      "to": "quark:oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:oak_post"
+    },
+    {
+      "to": "quark:oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:oak_post"
+    },
+    {
+      "to": "quark:spruce_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:spruce_post"
+    },
+    {
+      "to": "quark:spruce_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:spruce_post"
+    },
+    {
+      "to": "quark:stripped_acacia_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_acacia_post"
+    },
+    {
+      "to": "quark:stripped_acacia_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_acacia_post"
+    },
+    {
+      "to": "quark:stripped_azalea_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_azalea_post"
+    },
+    {
+      "to": "quark:stripped_azalea_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_azalea_post"
+    },
+    {
+      "to": "quark:stripped_birch_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_birch_post"
+    },
+    {
+      "to": "quark:stripped_birch_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_birch_post"
+    },
+    {
+      "to": "quark:stripped_blossom_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_blossom_post"
+    },
+    {
+      "to": "quark:stripped_blossom_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_blossom_post"
+    },
+    {
+      "to": "quark:stripped_crimson_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_crimson_post"
+    },
+    {
+      "to": "quark:stripped_crimson_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_crimson_post"
+    },
+    {
+      "to": "quark:stripped_dark_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_dark_oak_post"
+    },
+    {
+      "to": "quark:stripped_dark_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_dark_oak_post"
+    },
+    {
+      "to": "quark:stripped_jungle_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_jungle_post"
+    },
+    {
+      "to": "quark:stripped_jungle_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_jungle_post"
+    },
+    {
+      "to": "quark:stripped_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_oak_post"
+    },
+    {
+      "to": "quark:stripped_oak_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_oak_post"
+    },
+    {
+      "to": "quark:stripped_spruce_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_spruce_post"
+    },
+    {
+      "to": "quark:stripped_spruce_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_spruce_post"
+    },
+    {
+      "to": "quark:stripped_warped_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_warped_post"
+    },
+    {
+      "to": "quark:stripped_warped_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:stripped_warped_post"
+    },
+    {
+      "to": "quark:warped_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "true"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "chain"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:warped_post"
+    },
+    {
+      "to": "quark:warped_post",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "chain_north": "false"
+      },
+      "properties": {
+        "remove": [
+          "chain_north"
+        ],
+        "defaults": {
+          "connect_north": "none"
+        },
+        "rename": {
+          "chain_down": "connect_down",
+          "chain_up": "connect_up",
+          "chain_east": "connect_east",
+          "chain_west": "connect_west",
+          "chain_south": "connect_south"
+        },
+        "values": {
+          "connect_down": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_up": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_east": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_west": {
+            "true": "chain",
+            "false": "none"
+          },
+          "connect_south": {
+            "true": "chain",
+            "false": "none"
+          }
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "quark:warped_post"
+    }
+  ]
+}

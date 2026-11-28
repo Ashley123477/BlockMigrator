@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "id": "chipped_rough_cobblestone_recovery",
+  "version": 1,
+  "required_mods": [
+    "chipped"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "chipped:rough_cobblestone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "User requested recovery; rough_cobblestone exists in supplied Chipped 4.0.2 jar; original mapping was held back"
+      },
+      "from": "chipped:cobblestone_7"
+    }
+  ]
+}

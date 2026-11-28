@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_mekanism",
+  "version": 1,
+  "required_mods": [
+    "mekanism"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "thermal:lead_ore",
+      "to": "mekanism:lead_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:deepslate_lead_ore",
+      "to": "mekanism:deepslate_lead_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:tin_ore",
+      "to": "mekanism:tin_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:deepslate_tin_ore",
+      "to": "mekanism:deepslate_tin_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "biggerreactors:uranium_ore",
+      "to": "mekanism:uranium_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching uranium ore."
+      }
+    }
+  ]
+}

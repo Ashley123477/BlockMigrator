@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "id": "city_crimson_lantern",
+  "version": 1,
+  "required_mods": [
+    "suppsquared"
+  ],
+  "strict": true,
+  "description": "Moved crimson/brass lanterns; compatible properties preserved, new attachments default to unconnected. Copper handled by the existing copper pack.",
+  "rules": [
+    {
+      "to": "suppsquared:crimson_lantern",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:crimson_lantern"
+    },
+    {
+      "to": "suppsquared:brass_lantern",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:brass_lantern"
+    }
+  ]
+}

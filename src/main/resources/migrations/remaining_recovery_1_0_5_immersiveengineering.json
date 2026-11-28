@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_immersiveengineering",
+  "version": 1,
+  "required_mods": [
+    "immersiveengineering"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "thermal:silver_ore",
+      "to": "immersiveengineering:ore_silver",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:deepslate_silver_ore",
+      "to": "immersiveengineering:deepslate_ore_silver",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:nickel_ore",
+      "to": "immersiveengineering:ore_nickel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    },
+    {
+      "from": "thermal:deepslate_nickel_ore",
+      "to": "immersiveengineering:deepslate_ore_nickel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Matching material from installed mods. Sulfur loses deepslate host."
+      }
+    }
+  ]
+}

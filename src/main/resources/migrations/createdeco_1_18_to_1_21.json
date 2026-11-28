@@ -1,0 +1,4852 @@
+{
+  "format_version": 1,
+  "id": "createdeco_1_18_to_1_21",
+  "version": 2,
+  "required_mods": [
+    "createdeco"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:industrial_iron_bars_overlay",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_bars_overlay"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dean_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_long_bricks"
+    },
+    {
+      "to": "createdeco:brass_bars",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_bars"
+    },
+    {
+      "to": "createdeco:tiled_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_pearl_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:long_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dusk_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:short_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_brick_tiles"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_red_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:long_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dusk_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:copper_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:copper_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:long_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:long_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_pearl_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_long_bricks"
+    },
+    {
+      "to": "createdeco:long_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_brick_tiles"
+    },
+    {
+      "to": "createdeco:orange_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:orange_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_brick_tiles"
+    },
+    {
+      "to": "createdeco:short_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dusk_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_scarlet_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dean_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:industrial_iron_bars",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_bars"
+    },
+    {
+      "to": "createdeco:tiled_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:locked_industrial_iron_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:locked_cast_iron_door"
+    },
+    {
+      "to": "createdeco:yellow_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:yellow_cast_iron_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:light_gray_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:light_gray_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:industrial_iron_ladder",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_ladder",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_blue_bricks_stairs"
+    },
+    {
+      "to": "createdeco:industrial_iron_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_catwalk_stair"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:cyan_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cyan_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:red_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_cast_iron_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dean_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_long_bricks"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:long_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:light_blue_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:light_blue_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_pearl_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:industrial_iron_support",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_support",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:brass_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:brass_catwalk_stair"
+    },
+    {
+      "to": "createdeco:tiled_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dusk_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dusk_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_red_bricks_stairs"
+    },
+    {
+      "to": "createdeco:blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:red_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_netherite_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:long_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dean_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_short_bricks"
+    },
+    {
+      "to": "createdeco:black_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:black_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:blue_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_cast_iron_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:long_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_long_bricks_stairs"
+    },
+    {
+      "to": "minecraft:iron_bars",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:polished_iron_bars_overlay"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_pearl_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:pink_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:pink_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_red_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_blue_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:tiled_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:brass_bars_overlay",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_bars_overlay"
+    },
+    {
+      "to": "createdeco:cracked_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_long_bricks"
+    },
+    {
+      "to": "createdeco:lime_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:lime_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:industrial_iron_hull",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_hull"
+    },
+    {
+      "to": "createdeco:cracked_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_short_bricks"
+    },
+    {
+      "to": "createdeco:scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:scarlet_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dean_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_red_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:long_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:copper_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:copper_catwalk_stair"
+    },
+    {
+      "to": "createdeco:long_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dean_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:tiled_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_pearl_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_blue_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_bricks"
+    },
+    {
+      "to": "createdeco:tiled_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:industrial_iron_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:yellow_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:yellow_netherite_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:netherite_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:netherite_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_brick_tiles"
+    },
+    {
+      "to": "createdeco:long_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_bricks"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:yellow_brass_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:yellow_gold_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:industrial_iron_bars_overlay",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_bars_overlay"
+    },
+    {
+      "to": "createdeco:tiled_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_brick_tiles"
+    },
+    {
+      "to": "createdeco:long_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_long_bricks"
+    },
+    {
+      "to": "createdeco:mossy_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:tiled_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:pearl_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:purple_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:purple_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dean_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:iron_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:iron_catwalk_stair"
+    },
+    {
+      "to": "createdeco:cracked_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_brick_tiles"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_brick_tiles"
+    },
+    {
+      "to": "createdeco:short_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:pearl_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:short_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:brass_sheet_metal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_sheet_metal",
+      "properties": {
+        "defaults": {
+          "axis": "y"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dusk_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:zinc_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:zinc_catwalk_stair"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dusk_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_long_bricks"
+    },
+    {
+      "to": "createdeco:long_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:tiled_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_scarlet_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_short_bricks"
+    },
+    {
+      "to": "createdeco:green_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:green_cast_iron_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_scarlet_bricks_wall"
+    },
+    {
+      "to": "createdeco:umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_brick_tiles"
+    },
+    {
+      "to": "createdeco:brown_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:brown_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_brick_tiles"
+    },
+    {
+      "to": "createdeco:short_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_long_bricks"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_pearl_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_scarlet_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dean_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_long_bricks"
+    },
+    {
+      "to": "createdeco:scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:blue_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_netherite_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:green_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:green_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:green_brass_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:green_gold_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:short_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_brick_tiles"
+    },
+    {
+      "to": "createdeco:short_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:long_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_long_bricks"
+    },
+    {
+      "to": "createdeco:brass_mesh_fence",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_mesh_fence"
+    },
+    {
+      "to": "createdeco:industrial_iron_mesh_fence",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_mesh_fence"
+    },
+    {
+      "to": "createdeco:short_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_red_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:long_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:long_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:pearl_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_short_bricks"
+    },
+    {
+      "to": "createdeco:industrial_iron_bars",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_bars"
+    },
+    {
+      "to": "createdeco:pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:pearl_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_blue_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:gray_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gray_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_long_bricks"
+    },
+    {
+      "to": "createdeco:short_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:scarlet_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_scarlet_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:brass_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_catwalk_stair"
+    },
+    {
+      "to": "createdeco:yellow_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:yellow_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:brass_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:brass_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:tiled_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:tiled_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:zinc_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:zinc_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_scarlet_bricks_wall"
+    },
+    {
+      "to": "createdeco:brass_support",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_support",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_long_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:tiled_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_brick_tiles"
+    },
+    {
+      "to": "createdeco:tiled_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:tiled_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:scarlet_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:long_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dusk_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_red_bricks_wall"
+    },
+    {
+      "to": "createdeco:red_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_red_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:industrial_iron_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_trapdoor"
+    },
+    {
+      "to": "createdeco:umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_bricks"
+    },
+    {
+      "to": "createdeco:short_red_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:tiled_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:mossy_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_long_bricks"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_bricks_stairs"
+    },
+    {
+      "to": "createdeco:industrial_iron_support",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_support",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:andesite_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:andesite_catwalk_stair"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:industrial_iron_mesh_fence",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_mesh_fence"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:industrial_iron_sheet_metal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_sheet_metal",
+      "properties": {
+        "defaults": {
+          "axis": "y"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_bricks_wall"
+    },
+    {
+      "to": "createdeco:dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:red_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:gold_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:gold_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_bricks_stairs"
+    },
+    {
+      "to": "minecraft:iron_bars",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:polished_iron_bars"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_short_bricks"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_umber_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_short_bricks"
+    },
+    {
+      "to": "createdeco:cracked_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_brick_tiles"
+    },
+    {
+      "to": "createdeco:industrial_iron_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_catwalk_stair"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_blue_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_long_bricks"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_long_bricks"
+    },
+    {
+      "to": "createdeco:dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_bricks_stairs"
+    },
+    {
+      "to": "createdeco:short_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dusk_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_red_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_dusk_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:short_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:blue_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:scarlet_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dean_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_pearl_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_dean_bricks_stairs"
+    },
+    {
+      "to": "createdeco:short_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:worn_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_brick_tiles_stairs"
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:pearl_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_long_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_scarlet_brick_tiles_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:industrial_iron_sheet_metal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:netherite_sheet_metal",
+      "properties": {
+        "defaults": {
+          "axis": "y"
+        }
+      }
+    },
+    {
+      "to": "createdeco:brass_hull",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:gold_hull"
+    },
+    {
+      "to": "createdeco:mossy_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_brick_tiles"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_red_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_red_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:industrial_iron_ladder",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_ladder",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_blue_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:cracked_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_brick_tiles"
+    },
+    {
+      "to": "createdeco:long_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:short_dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_short_bricks_wall"
+    },
+    {
+      "to": "createdeco:short_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_short_bricks"
+    },
+    {
+      "to": "createdeco:blue_brass_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_gold_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:magenta_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:magenta_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:long_scarlet_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:scarlet_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:red_brass_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:red_gold_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:green_industrial_iron_lamp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:green_netherite_lamp",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_blue_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_blue_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:tiled_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_dean_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dean_brick_tiles_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_pearl_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_long_bricks"
+    },
+    {
+      "to": "createdeco:cracked_dusk_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_short_bricks_stairs"
+    },
+    {
+      "to": "createdeco:blue_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:blue_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_dusk_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_dusk_long_bricks"
+    },
+    {
+      "to": "createdeco:industrial_iron_hull",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_hull"
+    },
+    {
+      "to": "createdeco:mossy_dusk_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_dusk_brick_tiles_wall"
+    },
+    {
+      "to": "createdeco:cracked_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:cracked_scarlet_bricks_stairs"
+    },
+    {
+      "to": "createdeco:industrial_iron_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cast_iron_door"
+    },
+    {
+      "to": "createdeco:long_pearl_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:pearl_long_bricks_stairs"
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_blue_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:long_dean_bricks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dean_long_bricks"
+    },
+    {
+      "to": "createdeco:iron_coinstack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:iron_coinstack_block",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "createdeco:cracked_umber_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_worn_bricks_stairs"
+    },
+    {
+      "to": "createdeco:dean_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:dean_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:cracked_pearl_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:cracked_pearl_short_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:short_dusk_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:dusk_short_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_long_bricks_slab_vert"
+    },
+    {
+      "to": "createdeco:mossy_umber_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_worn_bricks_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "createdeco:mossy_blue_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family"
+      },
+      "from": "createdeco:mossy_blue_bricks_wall"
+    },
+    {
+      "to": "createdeco:mossy_scarlet_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Create Deco renamed resource family; nearest surviving material/shape/finish substituted"
+      },
+      "from": "createdeco:mossy_scarlet_brick_tiles_stairs"
+    }
+  ]
+}

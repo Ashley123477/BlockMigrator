@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_nifty",
+  "version": 2,
+  "required_mods": [
+    "crimeadditions"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "thermal:sulfur_ore",
+      "to": "crimeadditions:sulfur_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Verified CrimeAdditions 1.0.1 registry source and jar; retain matching host rock."
+      }
+    },
+    {
+      "from": "thermal:deepslate_sulfur_ore",
+      "to": "crimeadditions:deepslate_sulfur_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Verified CrimeAdditions 1.0.1 registry source and jar; retain matching host rock."
+      }
+    }
+  ]
+}

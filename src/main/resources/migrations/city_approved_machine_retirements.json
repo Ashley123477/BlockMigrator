@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "id": "city_approved_machine_retirements",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "description": "Approved city machine/dynamo, TConstruct tank/anvil and CGM workbench removals. Entity removal guarded by accepted air palette.",
+  "rules": [
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:machine_pulverizer"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:machine_pyrolyzer"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:machine_press"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:dynamo_magmatic"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:dynamo_stirling"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:scorched_fuel_tank"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:scorched_fuel_gauge"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:tinkers_anvil"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:scorched_anvil"
+    },
+    {
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "cgm:workbench"
+    }
+  ]
+}

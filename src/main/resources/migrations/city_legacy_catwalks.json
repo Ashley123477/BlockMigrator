@@ -1,0 +1,301 @@
+{
+  "format_version": 1,
+  "id": "city_legacy_catwalks",
+  "version": 1,
+  "required_mods": [
+    "createdeco",
+    "crimeadditions"
+  ],
+  "strict": true,
+  "description": "Preserve old catwalk height and attached rails using permanent CrimeAdditions blocks; original cardinal properties distinguish legacy from modern catwalks.",
+  "rules": [
+    {
+      "from": "createdeco:andesite_catwalk",
+      "to": "crimeadditions:legacy_andesite_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:andesite_catwalk",
+      "to": "crimeadditions:legacy_andesite_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:cast_iron_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:cast_iron_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:iron_catwalk",
+      "to": "crimeadditions:legacy_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:iron_catwalk",
+      "to": "crimeadditions:legacy_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:zinc_catwalk",
+      "to": "crimeadditions:legacy_zinc_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:zinc_catwalk",
+      "to": "crimeadditions:legacy_zinc_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:brass_catwalk",
+      "to": "crimeadditions:legacy_brass_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:brass_catwalk",
+      "to": "crimeadditions:legacy_brass_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:copper_catwalk",
+      "to": "crimeadditions:legacy_copper_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:copper_catwalk",
+      "to": "crimeadditions:legacy_copper_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:gold_catwalk",
+      "to": "crimeadditions:legacy_brass_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:gold_catwalk",
+      "to": "crimeadditions:legacy_brass_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:netherite_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:netherite_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:industrial_iron_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "true"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "createdeco:industrial_iron_catwalk",
+      "to": "crimeadditions:legacy_industrial_iron_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "north": "false"
+      },
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "id": "economy_infrastructure",
+  "version": 1,
+  "required_mods": ["ceconomy"],
+  "strict": true,
+  "rules": [
+    {"from":"calemieconomy:bank","to":"ceconomy:bank","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE"},
+    {"from":"calemieconomy:currency_network_cable","to":"ceconomy:currency_network_cable","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE"},
+    {"from":"calemieconomy:currency_network_cable_opaque","to":"ceconomy:currency_network_cable_block","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE"}
+  ]
+}

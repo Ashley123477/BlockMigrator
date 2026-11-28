@@ -1,0 +1,3372 @@
+{
+  "format_version": 1,
+  "id": "fantasyfurniture_1_18_to_1_21",
+  "version": 5,
+  "description": "Fantasy Furniture 3.14.0 to Complete 10.3; sofa/shelf/counter connections and verified door orientation preserved; restored 10.3 decorations/tables and two-part floor lights preserved.",
+  "required_mods": [
+    "fantasyfurniture_bone",
+    "fantasyfurniture_decorations",
+    "fantasyfurniture_dunmer",
+    "fantasyfurniture_necrolord",
+    "fantasyfurniture_nordic",
+    "fantasyfurniture_royal",
+    "fantasyfurniture_venthyr"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "fantasyfurniture:bone/skeleton/bed_double",
+      "to": "fantasyfurniture_bone:skeleton/bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/bed_single",
+      "to": "fantasyfurniture_bone:skeleton/bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/bench",
+      "to": "fantasyfurniture_bone:skeleton/bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/bookshelf",
+      "to": "fantasyfurniture_bone:skeleton/bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/carpet",
+      "to": "fantasyfurniture_bone:skeleton/carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/chair",
+      "to": "fantasyfurniture_bone:skeleton/chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/chandelier",
+      "to": "fantasyfurniture_bone:skeleton/chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/chest",
+      "to": "fantasyfurniture_bone:skeleton/chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/counter",
+      "to": "fantasyfurniture_bone:skeleton/counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/desk_left",
+      "to": "fantasyfurniture_bone:skeleton/desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/desk_right",
+      "to": "fantasyfurniture_bone:skeleton/desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/door_double",
+      "to": "fantasyfurniture_bone:skeleton/door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/door_single",
+      "to": "fantasyfurniture_bone:skeleton/door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/drawer",
+      "to": "fantasyfurniture_bone:skeleton/drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/dresser",
+      "to": "fantasyfurniture_bone:skeleton/dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/floor_light",
+      "to": "fantasyfurniture_bone:skeleton/floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/lockbox",
+      "to": "fantasyfurniture_bone:skeleton/lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/oven",
+      "to": "fantasyfurniture_bone:skeleton/oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/painting_small",
+      "to": "fantasyfurniture_bone:skeleton/painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/painting_wide",
+      "to": "fantasyfurniture_bone:skeleton/painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/shelf",
+      "to": "fantasyfurniture_bone:skeleton/shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/skull",
+      "to": "fantasyfurniture_bone:skeleton/skull",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/sofa",
+      "to": "fantasyfurniture_bone:skeleton/sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/stool",
+      "to": "fantasyfurniture_bone:skeleton/stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/table_large",
+      "to": "fantasyfurniture_bone:skeleton/table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/table_small",
+      "to": "fantasyfurniture_bone:skeleton/table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/table_wide",
+      "to": "fantasyfurniture_bone:skeleton/table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/wall_light",
+      "to": "fantasyfurniture_bone:skeleton/wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/wardrobe_bottom",
+      "to": "fantasyfurniture_bone:skeleton/wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/wardrobe_top",
+      "to": "fantasyfurniture_bone:skeleton/wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/skeleton/wool",
+      "to": "fantasyfurniture_bone:skeleton/wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/bed_double",
+      "to": "fantasyfurniture_bone:wither/bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/bed_single",
+      "to": "fantasyfurniture_bone:wither/bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/bench",
+      "to": "fantasyfurniture_bone:wither/bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/bookshelf",
+      "to": "fantasyfurniture_bone:wither/bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/carpet",
+      "to": "fantasyfurniture_bone:wither/carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/chair",
+      "to": "fantasyfurniture_bone:wither/chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/chandelier",
+      "to": "fantasyfurniture_bone:wither/chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/chest",
+      "to": "fantasyfurniture_bone:wither/chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/counter",
+      "to": "fantasyfurniture_bone:wither/counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/desk_left",
+      "to": "fantasyfurniture_bone:wither/desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/desk_right",
+      "to": "fantasyfurniture_bone:wither/desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/door_double",
+      "to": "fantasyfurniture_bone:wither/door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/door_single",
+      "to": "fantasyfurniture_bone:wither/door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/drawer",
+      "to": "fantasyfurniture_bone:wither/drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/dresser",
+      "to": "fantasyfurniture_bone:wither/dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/floor_light",
+      "to": "fantasyfurniture_bone:wither/floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/lockbox",
+      "to": "fantasyfurniture_bone:wither/lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/oven",
+      "to": "fantasyfurniture_bone:wither/oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/painting_small",
+      "to": "fantasyfurniture_bone:wither/painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/painting_wide",
+      "to": "fantasyfurniture_bone:wither/painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/shelf",
+      "to": "fantasyfurniture_bone:wither/shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/skull",
+      "to": "fantasyfurniture_bone:wither/skull",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/sofa",
+      "to": "fantasyfurniture_bone:wither/sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/stool",
+      "to": "fantasyfurniture_bone:wither/stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/table_large",
+      "to": "fantasyfurniture_bone:wither/table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/table_small",
+      "to": "fantasyfurniture_bone:wither/table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/table_wide",
+      "to": "fantasyfurniture_bone:wither/table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/wall_light",
+      "to": "fantasyfurniture_bone:wither/wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/wardrobe_bottom",
+      "to": "fantasyfurniture_bone:wither/wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/wardrobe_top",
+      "to": "fantasyfurniture_bone:wither/wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:bone/wither/wool",
+      "to": "fantasyfurniture_bone:wither/wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/berry_basket_blueberry",
+      "to": "fantasyfurniture_decorations:berry_basket_blueberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/berry_basket_empty",
+      "to": "fantasyfurniture_decorations:berry_basket_empty",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/berry_basket_strawberry",
+      "to": "fantasyfurniture_decorations:berry_basket_strawberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/berry_basket_sweetberry",
+      "to": "fantasyfurniture_decorations:berry_basket_sweetberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bolts_of_cloth",
+      "to": "fantasyfurniture_decorations:bolts_of_cloth",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_candles",
+      "to": "fantasyfurniture_bone:candles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_skeleton_chalices",
+      "to": "fantasyfurniture_bone:skeleton_chalices",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_skeleton_pile",
+      "to": "fantasyfurniture_bone:skeleton_pile",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_skeleton_skull_blossoms",
+      "to": "fantasyfurniture_bone:skeleton_skull_blossoms",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_wither_chalices",
+      "to": "fantasyfurniture_bone:wither_chalices",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_wither_pile",
+      "to": "fantasyfurniture_bone:wither_pile",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bone_wither_skull_blossoms",
+      "to": "fantasyfurniture_bone:wither_skull_blossoms",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/book_stack",
+      "to": "fantasyfurniture_decorations:book_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bowl_beetroot_soup",
+      "to": "fantasyfurniture_decorations:bowl_beetroot_soup",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bowl_empty",
+      "to": "fantasyfurniture_decorations:bowl_empty",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bowl_mushroom_stew",
+      "to": "fantasyfurniture_decorations:bowl_mushroom_stew",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/brewing_cauldron",
+      "to": "fantasyfurniture_decorations:brewing_cauldron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/bronze_chain",
+      "to": "fantasyfurniture_decorations:bronze_chain",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/coin_stack_gold",
+      "to": "fantasyfurniture_decorations:coin_stack_gold",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/coin_stack_iron",
+      "to": "fantasyfurniture_decorations:coin_stack_iron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/cookie_jar",
+      "to": "fantasyfurniture_decorations:cookie_jar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/dunmer_pottery_0",
+      "to": "fantasyfurniture_dunmer:pottery_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/dunmer_pottery_1",
+      "to": "fantasyfurniture_dunmer:pottery_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/fairy_lights_1",
+      "to": "fantasyfurniture_decorations:fairy_lights_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/fairy_lights_2",
+      "to": "fantasyfurniture_decorations:fairy_lights_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/floating_tomes",
+      "to": "fantasyfurniture_decorations:floating_tomes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/gravestone",
+      "to": "fantasyfurniture_decorations:gravestone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/hanging_herbs",
+      "to": "fantasyfurniture_decorations:hanging_herbs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/muffins_blueberry",
+      "to": "fantasyfurniture_decorations:muffins_blueberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/muffins_chocolate",
+      "to": "fantasyfurniture_decorations:muffins_chocolate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/muffins_sweetberry",
+      "to": "fantasyfurniture_decorations:muffins_sweetberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/mushrooms_brown",
+      "to": "fantasyfurniture_decorations:mushrooms_brown",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/mushrooms_red",
+      "to": "fantasyfurniture_decorations:mushrooms_red",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/necrolord_candelabra",
+      "to": "fantasyfurniture_necrolord:candelabra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/nordic_boiled_creme_treats",
+      "to": "fantasyfurniture_nordic:boiled_creme_treats",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/nordic_mead_bottles",
+      "to": "fantasyfurniture_nordic:mead_bottles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/nordic_soul_gems_dark",
+      "to": "fantasyfurniture_nordic:soul_gems_dark",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/nordic_soul_gems_light",
+      "to": "fantasyfurniture_nordic:soul_gems_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/nordic_sweetrolls",
+      "to": "fantasyfurniture_nordic:sweetrolls",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/paper_stack",
+      "to": "fantasyfurniture_decorations:paper_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/potion_bottles",
+      "to": "fantasyfurniture_decorations:potion_bottles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/potion_bottles_dyeable",
+      "to": "fantasyfurniture_decorations:potion_bottles_dyeable",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/presents_stack_1",
+      "to": "fantasyfurniture_decorations:presents_stack_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/presents_stack_2",
+      "to": "fantasyfurniture_decorations:presents_stack_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_candelabra",
+      "to": "fantasyfurniture_royal:candelabra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_chalices",
+      "to": "fantasyfurniture_royal:chalices",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_crown",
+      "to": "fantasyfurniture_royal:crown",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_cushioned_crown",
+      "to": "fantasyfurniture_royal:cushioned_crown",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_floor_cushion",
+      "to": "fantasyfurniture_royal:floor_cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_food_0",
+      "to": "fantasyfurniture_royal:food_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_food_1",
+      "to": "fantasyfurniture_royal:food_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_platter",
+      "to": "fantasyfurniture_royal:platter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_wall_mirror_large",
+      "to": "fantasyfurniture_royal:wall_mirror_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/royal_wall_mirror_small",
+      "to": "fantasyfurniture_royal:wall_mirror_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/snowballs",
+      "to": "fantasyfurniture_decorations:snowballs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/spider_web_small",
+      "to": "fantasyfurniture_decorations:spider_web_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/spider_web_wide",
+      "to": "fantasyfurniture_decorations:spider_web_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/stackable_pumpkins",
+      "to": "fantasyfurniture_decorations:stackable_pumpkins",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/stocking",
+      "to": "fantasyfurniture_decorations:stocking",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/tankards_empty",
+      "to": "fantasyfurniture_decorations:tankards_empty",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/tankards_honeymead",
+      "to": "fantasyfurniture_decorations:tankards_honeymead",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/tankards_milk",
+      "to": "fantasyfurniture_decorations:tankards_milk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/tankards_sweetberry",
+      "to": "fantasyfurniture_decorations:tankards_sweetberry",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_banner",
+      "to": "fantasyfurniture_venthyr:banner",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_candles",
+      "to": "fantasyfurniture_venthyr:candles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_chalices",
+      "to": "fantasyfurniture_venthyr:chalices",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_food_0",
+      "to": "fantasyfurniture_venthyr:food_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_food_1",
+      "to": "fantasyfurniture_venthyr:food_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_platter",
+      "to": "fantasyfurniture_venthyr:platter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_tea_cups",
+      "to": "fantasyfurniture_venthyr:tea_cups",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_tea_set",
+      "to": "fantasyfurniture_venthyr:tea_set",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_tomes",
+      "to": "fantasyfurniture_venthyr:tomes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:decorations/venthyr_widow_bloom",
+      "to": "fantasyfurniture_venthyr:widow_bloom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/bed_double",
+      "to": "fantasyfurniture_dunmer:bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/bed_single",
+      "to": "fantasyfurniture_dunmer:bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/bench",
+      "to": "fantasyfurniture_dunmer:bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/bookshelf",
+      "to": "fantasyfurniture_dunmer:bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/carpet",
+      "to": "fantasyfurniture_dunmer:carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/chair",
+      "to": "fantasyfurniture_dunmer:chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "when": {
+        "multi_block_index": "0"
+      },
+      "properties": {
+        "remove": [
+          "part",
+          "multi_block_index"
+        ]
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/chair",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "false"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/chair",
+      "to": "minecraft:water",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "true"
+      },
+      "properties": {
+        "auto_preserve": false,
+        "defaults": {
+          "level": "0"
+        }
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/chandelier",
+      "to": "fantasyfurniture_dunmer:chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/chest",
+      "to": "fantasyfurniture_dunmer:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/counter",
+      "to": "fantasyfurniture_dunmer:counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/cushion",
+      "to": "fantasyfurniture_dunmer:cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/desk_left",
+      "to": "fantasyfurniture_dunmer:desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/desk_right",
+      "to": "fantasyfurniture_dunmer:desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/door_double",
+      "to": "fantasyfurniture_dunmer:door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/door_single",
+      "to": "fantasyfurniture_dunmer:door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/drawer",
+      "to": "fantasyfurniture_dunmer:drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/dresser",
+      "to": "fantasyfurniture_dunmer:dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/floor_light",
+      "to": "fantasyfurniture_dunmer:floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/lockbox",
+      "to": "fantasyfurniture_dunmer:lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/oven",
+      "to": "fantasyfurniture_dunmer:oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/painting_small",
+      "to": "fantasyfurniture_dunmer:painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/painting_wide",
+      "to": "fantasyfurniture_dunmer:painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/shelf",
+      "to": "fantasyfurniture_dunmer:shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/sofa",
+      "to": "fantasyfurniture_dunmer:sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/stool",
+      "to": "fantasyfurniture_dunmer:stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/table_large",
+      "to": "fantasyfurniture_dunmer:table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/table_small",
+      "to": "fantasyfurniture_dunmer:table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/table_wide",
+      "to": "fantasyfurniture_dunmer:table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/wall_light",
+      "to": "fantasyfurniture_dunmer:wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/wardrobe_bottom",
+      "to": "fantasyfurniture_dunmer:wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/wardrobe_top",
+      "to": "fantasyfurniture_dunmer:wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:dunmer/wool",
+      "to": "fantasyfurniture_dunmer:wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/bed_double",
+      "to": "fantasyfurniture_necrolord:bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/bed_single",
+      "to": "fantasyfurniture_necrolord:bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/bench",
+      "to": "fantasyfurniture_necrolord:bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/bookshelf",
+      "to": "fantasyfurniture_necrolord:bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/carpet",
+      "to": "fantasyfurniture_necrolord:carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/chair",
+      "to": "fantasyfurniture_necrolord:chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "when": {
+        "multi_block_index": "0"
+      },
+      "properties": {
+        "remove": [
+          "part",
+          "multi_block_index"
+        ]
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/chair",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "false"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/chair",
+      "to": "minecraft:water",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "true"
+      },
+      "properties": {
+        "auto_preserve": false,
+        "defaults": {
+          "level": "0"
+        }
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/chandelier",
+      "to": "fantasyfurniture_necrolord:chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/chest",
+      "to": "fantasyfurniture_necrolord:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/counter",
+      "to": "fantasyfurniture_necrolord:counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/cushion",
+      "to": "fantasyfurniture_necrolord:cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/desk_left",
+      "to": "fantasyfurniture_necrolord:desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/desk_right",
+      "to": "fantasyfurniture_necrolord:desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/door_double",
+      "to": "fantasyfurniture_necrolord:door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/door_single",
+      "to": "fantasyfurniture_necrolord:door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/drawer",
+      "to": "fantasyfurniture_necrolord:drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/dresser",
+      "to": "fantasyfurniture_necrolord:dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/floor_light",
+      "to": "fantasyfurniture_necrolord:floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/lockbox",
+      "to": "fantasyfurniture_necrolord:lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/oven",
+      "to": "fantasyfurniture_necrolord:oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/painting_small",
+      "to": "fantasyfurniture_necrolord:painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/painting_wide",
+      "to": "fantasyfurniture_necrolord:painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/shelf",
+      "to": "fantasyfurniture_necrolord:shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/sofa",
+      "to": "fantasyfurniture_necrolord:sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/stool",
+      "to": "fantasyfurniture_necrolord:stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/table_large",
+      "to": "fantasyfurniture_necrolord:table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/table_small",
+      "to": "fantasyfurniture_necrolord:table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/table_wide",
+      "to": "fantasyfurniture_necrolord:table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/wall_light",
+      "to": "fantasyfurniture_necrolord:wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/wardrobe_bottom",
+      "to": "fantasyfurniture_necrolord:wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/wardrobe_top",
+      "to": "fantasyfurniture_necrolord:wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:necrolord/wool",
+      "to": "fantasyfurniture_necrolord:wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/bed_double",
+      "to": "fantasyfurniture_nordic:bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/bed_single",
+      "to": "fantasyfurniture_nordic:bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/bench",
+      "to": "fantasyfurniture_nordic:bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/bookshelf",
+      "to": "fantasyfurniture_nordic:bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/carpet",
+      "to": "fantasyfurniture_nordic:carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/chair",
+      "to": "fantasyfurniture_nordic:chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/chandelier",
+      "to": "fantasyfurniture_nordic:chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/chest",
+      "to": "fantasyfurniture_nordic:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/counter",
+      "to": "fantasyfurniture_nordic:counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/cushion",
+      "to": "fantasyfurniture_nordic:cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/desk_left",
+      "to": "fantasyfurniture_nordic:desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/desk_right",
+      "to": "fantasyfurniture_nordic:desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/door_double",
+      "to": "fantasyfurniture_nordic:door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/door_single",
+      "to": "fantasyfurniture_nordic:door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/drawer",
+      "to": "fantasyfurniture_nordic:drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/dresser",
+      "to": "fantasyfurniture_nordic:dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/floor_light",
+      "to": "fantasyfurniture_nordic:floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/lockbox",
+      "to": "fantasyfurniture_nordic:lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/oven",
+      "to": "fantasyfurniture_nordic:oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/painting_small",
+      "to": "fantasyfurniture_nordic:painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/painting_wide",
+      "to": "fantasyfurniture_nordic:painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/shelf",
+      "to": "fantasyfurniture_nordic:shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/sofa",
+      "to": "fantasyfurniture_nordic:sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/stool",
+      "to": "fantasyfurniture_nordic:stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/table_large",
+      "to": "fantasyfurniture_nordic:table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/table_small",
+      "to": "fantasyfurniture_nordic:table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/table_wide",
+      "to": "fantasyfurniture_nordic:table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/wall_light",
+      "to": "fantasyfurniture_nordic:wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/wardrobe_bottom",
+      "to": "fantasyfurniture_nordic:wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/wardrobe_top",
+      "to": "fantasyfurniture_nordic:wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:nordic/wool",
+      "to": "fantasyfurniture_nordic:wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/bed_double",
+      "to": "fantasyfurniture_royal:bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/bed_single",
+      "to": "fantasyfurniture_royal:bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/bench",
+      "to": "fantasyfurniture_royal:bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/bookshelf",
+      "to": "fantasyfurniture_royal:bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/carpet",
+      "to": "fantasyfurniture_royal:carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/chair",
+      "to": "fantasyfurniture_royal:chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "when": {
+        "multi_block_index": "0"
+      },
+      "properties": {
+        "remove": [
+          "part",
+          "multi_block_index"
+        ]
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/chair",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "false"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/chair",
+      "to": "minecraft:water",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "true"
+      },
+      "properties": {
+        "auto_preserve": false,
+        "defaults": {
+          "level": "0"
+        }
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/chandelier",
+      "to": "fantasyfurniture_royal:chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/chest",
+      "to": "fantasyfurniture_royal:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/counter",
+      "to": "fantasyfurniture_royal:counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/cushion",
+      "to": "fantasyfurniture_royal:cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/desk_left",
+      "to": "fantasyfurniture_royal:desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/desk_right",
+      "to": "fantasyfurniture_royal:desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/door_double",
+      "to": "fantasyfurniture_royal:door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/door_single",
+      "to": "fantasyfurniture_royal:door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/drawer",
+      "to": "fantasyfurniture_royal:drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/dresser",
+      "to": "fantasyfurniture_royal:dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/floor_light",
+      "to": "fantasyfurniture_royal:floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "part": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "bottom": "0",
+            "top": "1"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/lockbox",
+      "to": "fantasyfurniture_royal:lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/oven",
+      "to": "fantasyfurniture_royal:oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/painting_small",
+      "to": "fantasyfurniture_royal:painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/painting_wide",
+      "to": "fantasyfurniture_royal:painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/shelf",
+      "to": "fantasyfurniture_royal:shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/sofa",
+      "to": "fantasyfurniture_royal:sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/stool",
+      "to": "fantasyfurniture_royal:stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/table_large",
+      "to": "fantasyfurniture_royal:table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/table_small",
+      "to": "fantasyfurniture_royal:table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/table_wide",
+      "to": "fantasyfurniture_royal:table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/wall_light",
+      "to": "fantasyfurniture_royal:wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/wardrobe_bottom",
+      "to": "fantasyfurniture_royal:wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/wardrobe_top",
+      "to": "fantasyfurniture_royal:wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:royal/wool",
+      "to": "fantasyfurniture_royal:wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/bed_double",
+      "to": "fantasyfurniture_venthyr:bed_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/bed_single",
+      "to": "fantasyfurniture_venthyr:bed_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/bench",
+      "to": "fantasyfurniture_venthyr:bench",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/bookshelf",
+      "to": "fantasyfurniture_venthyr:bookshelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/carpet",
+      "to": "fantasyfurniture_venthyr:carpet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/chair",
+      "to": "fantasyfurniture_venthyr:chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "when": {
+        "multi_block_index": "0"
+      },
+      "properties": {
+        "remove": [
+          "part",
+          "multi_block_index"
+        ]
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/chair",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "false"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/chair",
+      "to": "minecraft:water",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "multi_block_index": "1",
+        "waterlogged": "true"
+      },
+      "properties": {
+        "auto_preserve": false,
+        "defaults": {
+          "level": "0"
+        }
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/chandelier",
+      "to": "fantasyfurniture_venthyr:chandelier",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/chest",
+      "to": "fantasyfurniture_venthyr:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/counter",
+      "to": "fantasyfurniture_venthyr:counter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/cushion",
+      "to": "fantasyfurniture_venthyr:cushion",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/desk_left",
+      "to": "fantasyfurniture_venthyr:desk_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/desk_right",
+      "to": "fantasyfurniture_venthyr:desk_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/door_double",
+      "to": "fantasyfurniture_venthyr:door_double",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/door_single",
+      "to": "fantasyfurniture_venthyr:door_single",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "half": "multi_block_index"
+        },
+        "values": {
+          "multi_block_index": {
+            "lower": "0",
+            "upper": "1"
+          },
+          "facing": {
+            "north": "south",
+            "south": "north",
+            "east": "west",
+            "west": "east"
+          }
+        },
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/drawer",
+      "to": "fantasyfurniture_venthyr:drawer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/dresser",
+      "to": "fantasyfurniture_venthyr:dresser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/floor_light",
+      "to": "fantasyfurniture_venthyr:floor_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "when": {
+        "part": "bottom"
+      },
+      "properties": {
+        "remove": [
+          "part",
+          "multi_block_index"
+        ]
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/floor_light",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "part": "top",
+        "waterlogged": "false"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/floor_light",
+      "to": "minecraft:water",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "part": "top",
+        "waterlogged": "true"
+      },
+      "properties": {
+        "auto_preserve": false,
+        "defaults": {
+          "level": "0"
+        }
+      },
+      "metadata": {
+        "evidence": "Owner approved retaining complete native furniture and retiring redundant legacy upper cells; preserve water when waterlogged."
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/lockbox",
+      "to": "fantasyfurniture_venthyr:lockbox",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/oven",
+      "to": "fantasyfurniture_venthyr:oven",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/painting_small",
+      "to": "fantasyfurniture_venthyr:painting_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/painting_wide",
+      "to": "fantasyfurniture_venthyr:painting_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/shelf",
+      "to": "fantasyfurniture_venthyr:shelf",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/sofa",
+      "to": "fantasyfurniture_venthyr:sofa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      },
+      "properties": {
+        "rename": {
+          "connection": "connection_type"
+        },
+        "values": {
+          "connection_type": {
+            "corner": "inner_left"
+          }
+        }
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/stool",
+      "to": "fantasyfurniture_venthyr:stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_large",
+      "to": "fantasyfurniture_venthyr:table_large",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_large_fancy",
+      "to": "fantasyfurniture_venthyr:table_large_fancy",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_small",
+      "to": "fantasyfurniture_venthyr:table_small",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_small_fancy",
+      "to": "fantasyfurniture_venthyr:table_small_fancy",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_wide",
+      "to": "fantasyfurniture_venthyr:table_wide",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/table_wide_fancy",
+      "to": "fantasyfurniture_venthyr:table_wide_fancy",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/wall_light",
+      "to": "fantasyfurniture_venthyr:wall_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/wardrobe_bottom",
+      "to": "fantasyfurniture_venthyr:wardrobe_bottom",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/wardrobe_top",
+      "to": "fantasyfurniture_venthyr:wardrobe_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    },
+    {
+      "from": "fantasyfurniture:venthyr/wool",
+      "to": "fantasyfurniture_venthyr:wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same furniture resource path moved into bundled furniture-set namespace"
+      }
+    }
+  ]
+}

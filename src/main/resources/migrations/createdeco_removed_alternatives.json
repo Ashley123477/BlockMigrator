@@ -1,0 +1,336 @@
+{
+  "format_version": 1,
+  "id": "createdeco_removed_alternatives",
+  "version": 1,
+  "required_mods": [
+    "createdeco",
+    "create",
+    "immersiveengineering"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "immersiveengineering:slab_sheetmetal_steel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:netherite_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:copper_sheet_stairs"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_steel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:netherite_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_gold",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:gold_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:iron_sheet_stairs"
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_steel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:cast_iron_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:netherite_sheet_stairs"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_electrum",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:brass_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:cast_iron_sheet_stairs"
+    },
+    {
+      "to": "minecraft:copper_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:copper_trapdoor"
+    },
+    {
+      "to": "createdeco:light_gray_placard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:white_decal",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "powered": "false",
+          "face": "wall"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:stairs_alu_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:zinc_sheet_stairs"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_iron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:andesite_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:gold_sheet_stairs"
+    },
+    {
+      "to": "createdeco:iron_ladder",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:gold_ladder",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_electrum",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:brass_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "minecraft:copper_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:copper_door"
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_copper",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:copper_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "minecraft:brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:red_bricks_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_steel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:cast_iron_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_aluminum",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:zinc_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:brass_sheet_stairs"
+    },
+    {
+      "to": "create:industrial_iron_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:cast_iron_block"
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_aluminum",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:zinc_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_gold",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:gold_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_copper",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:copper_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_iron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:andesite_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:slab_sheetmetal_iron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:iron_sheet_slab",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersiveengineering:sheetmetal_iron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:iron_sheet_slab_vert"
+    },
+    {
+      "to": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Create Deco variant; nearest available material/shape (vertical sheet slabs become full sheets)"
+      },
+      "from": "createdeco:andesite_sheet_stairs"
+    }
+  ]
+}

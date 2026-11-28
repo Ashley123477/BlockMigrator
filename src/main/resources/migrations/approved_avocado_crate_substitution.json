@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "id": "approved_avocado_crate_substitution",
+  "version": 1,
+  "description": "User-approved avocado bundle to registered avocado crate replacement, 2026-10-07.",
+  "required_mods": ["culturaldelights"],
+  "strict": true,
+  "rules": [{
+    "from": "culturaldelights:avocado_bundle",
+    "to": "culturaldelights:avocado_crate",
+    "action": "migrate",
+    "migration_class": "SAFE_AUTO",
+    "metadata": {"evidence": "Explicit user choice: replace avocado bundles with avocado crates."}
+  }]
+}

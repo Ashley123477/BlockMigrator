@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "id": "city_remaining_cfm",
+  "version": 1,
+  "required_mods": [
+    "nfm"
+  ],
+  "strict": true,
+  "description": "Direct installed same-material furniture; facing, desk connections and open state preserved. Inventory/entity helper handles cabinets.",
+  "rules": [
+    {
+      "to": "nfm:stone_chair",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "cfm:stone_chair"
+    },
+    {
+      "to": "nfm:stone_bedside_cabinet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "cfm:stone_bedside_cabinet"
+    },
+    {
+      "to": "nfm:andesite_desk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "cfm:andesite_desk"
+    },
+    {
+      "to": "nfm:andesite_desk_cabinet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "cfm:andesite_desk_cabinet"
+    }
+  ]
+}

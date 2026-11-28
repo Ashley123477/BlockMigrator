@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "id": "city_coin_stacks",
+  "version": 1,
+  "required_mods": [
+    "ceconomy"
+  ],
+  "strict": true,
+  "description": "Same material coin stacks with modern name order.",
+  "rules": [
+    {
+      "to": "ceconomy:copper_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_copper"
+    },
+    {
+      "to": "ceconomy:silver_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_silver"
+    },
+    {
+      "to": "ceconomy:gold_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_gold"
+    },
+    {
+      "to": "ceconomy:platinum_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_platinum"
+    },
+    {
+      "to": "ceconomy:diamond_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_diamond"
+    },
+    {
+      "to": "ceconomy:netherite_coin_stack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "calemieconomy:coin_stack_netherite"
+    }
+  ]
+}

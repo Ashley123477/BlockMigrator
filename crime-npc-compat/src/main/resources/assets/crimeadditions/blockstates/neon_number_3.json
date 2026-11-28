@@ -1,0 +1,372 @@
+{
+  "variants": {
+    "color=white,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_white"
+    },
+    "color=white,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_white",
+      "y": 90
+    },
+    "color=white,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_white",
+      "y": 180
+    },
+    "color=white,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_white",
+      "y": 270
+    },
+    "color=white,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_white",
+      "x": 270
+    },
+    "color=white,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_white",
+      "x": 90
+    },
+    "color=orange,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_orange"
+    },
+    "color=orange,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_orange",
+      "y": 90
+    },
+    "color=orange,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_orange",
+      "y": 180
+    },
+    "color=orange,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_orange",
+      "y": 270
+    },
+    "color=orange,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_orange",
+      "x": 270
+    },
+    "color=orange,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_orange",
+      "x": 90
+    },
+    "color=magenta,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_magenta"
+    },
+    "color=magenta,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_magenta",
+      "y": 90
+    },
+    "color=magenta,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_magenta",
+      "y": 180
+    },
+    "color=magenta,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_magenta",
+      "y": 270
+    },
+    "color=magenta,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_magenta",
+      "x": 270
+    },
+    "color=magenta,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_magenta",
+      "x": 90
+    },
+    "color=light_blue,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_light_blue"
+    },
+    "color=light_blue,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_light_blue",
+      "y": 90
+    },
+    "color=light_blue,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_light_blue",
+      "y": 180
+    },
+    "color=light_blue,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_light_blue",
+      "y": 270
+    },
+    "color=light_blue,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_light_blue",
+      "x": 270
+    },
+    "color=light_blue,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_light_blue",
+      "x": 90
+    },
+    "color=yellow,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_yellow"
+    },
+    "color=yellow,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_yellow",
+      "y": 90
+    },
+    "color=yellow,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_yellow",
+      "y": 180
+    },
+    "color=yellow,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_yellow",
+      "y": 270
+    },
+    "color=yellow,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_yellow",
+      "x": 270
+    },
+    "color=yellow,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_yellow",
+      "x": 90
+    },
+    "color=lime,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_lime"
+    },
+    "color=lime,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_lime",
+      "y": 90
+    },
+    "color=lime,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_lime",
+      "y": 180
+    },
+    "color=lime,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_lime",
+      "y": 270
+    },
+    "color=lime,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_lime",
+      "x": 270
+    },
+    "color=lime,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_lime",
+      "x": 90
+    },
+    "color=pink,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_pink"
+    },
+    "color=pink,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_pink",
+      "y": 90
+    },
+    "color=pink,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_pink",
+      "y": 180
+    },
+    "color=pink,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_pink",
+      "y": 270
+    },
+    "color=pink,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_pink",
+      "x": 270
+    },
+    "color=pink,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_pink",
+      "x": 90
+    },
+    "color=gray,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_gray"
+    },
+    "color=gray,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_gray",
+      "y": 90
+    },
+    "color=gray,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_gray",
+      "y": 180
+    },
+    "color=gray,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_gray",
+      "y": 270
+    },
+    "color=gray,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_gray",
+      "x": 270
+    },
+    "color=gray,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_gray",
+      "x": 90
+    },
+    "color=light_gray,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_light_gray"
+    },
+    "color=light_gray,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_light_gray",
+      "y": 90
+    },
+    "color=light_gray,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_light_gray",
+      "y": 180
+    },
+    "color=light_gray,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_light_gray",
+      "y": 270
+    },
+    "color=light_gray,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_light_gray",
+      "x": 270
+    },
+    "color=light_gray,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_light_gray",
+      "x": 90
+    },
+    "color=cyan,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_cyan"
+    },
+    "color=cyan,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_cyan",
+      "y": 90
+    },
+    "color=cyan,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_cyan",
+      "y": 180
+    },
+    "color=cyan,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_cyan",
+      "y": 270
+    },
+    "color=cyan,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_cyan",
+      "x": 270
+    },
+    "color=cyan,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_cyan",
+      "x": 90
+    },
+    "color=purple,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_purple"
+    },
+    "color=purple,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_purple",
+      "y": 90
+    },
+    "color=purple,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_purple",
+      "y": 180
+    },
+    "color=purple,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_purple",
+      "y": 270
+    },
+    "color=purple,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_purple",
+      "x": 270
+    },
+    "color=purple,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_purple",
+      "x": 90
+    },
+    "color=blue,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_blue"
+    },
+    "color=blue,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_blue",
+      "y": 90
+    },
+    "color=blue,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_blue",
+      "y": 180
+    },
+    "color=blue,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_blue",
+      "y": 270
+    },
+    "color=blue,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_blue",
+      "x": 270
+    },
+    "color=blue,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_blue",
+      "x": 90
+    },
+    "color=brown,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_brown"
+    },
+    "color=brown,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_brown",
+      "y": 90
+    },
+    "color=brown,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_brown",
+      "y": 180
+    },
+    "color=brown,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_brown",
+      "y": 270
+    },
+    "color=brown,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_brown",
+      "x": 270
+    },
+    "color=brown,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_brown",
+      "x": 90
+    },
+    "color=green,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_green"
+    },
+    "color=green,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_green",
+      "y": 90
+    },
+    "color=green,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_green",
+      "y": 180
+    },
+    "color=green,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_green",
+      "y": 270
+    },
+    "color=green,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_green",
+      "x": 270
+    },
+    "color=green,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_green",
+      "x": 90
+    },
+    "color=red,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_red"
+    },
+    "color=red,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_red",
+      "y": 90
+    },
+    "color=red,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_red",
+      "y": 180
+    },
+    "color=red,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_red",
+      "y": 270
+    },
+    "color=red,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_red",
+      "x": 270
+    },
+    "color=red,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_red",
+      "x": 90
+    },
+    "color=black,facing=north": {
+      "model": "crimeadditions:block/neon_number_3_black"
+    },
+    "color=black,facing=east": {
+      "model": "crimeadditions:block/neon_number_3_black",
+      "y": 90
+    },
+    "color=black,facing=south": {
+      "model": "crimeadditions:block/neon_number_3_black",
+      "y": 180
+    },
+    "color=black,facing=west": {
+      "model": "crimeadditions:block/neon_number_3_black",
+      "y": 270
+    },
+    "color=black,facing=up": {
+      "model": "crimeadditions:block/neon_number_3_black",
+      "x": 270
+    },
+    "color=black,facing=down": {
+      "model": "crimeadditions:block/neon_number_3_black",
+      "x": 90
+    }
+  }
+}

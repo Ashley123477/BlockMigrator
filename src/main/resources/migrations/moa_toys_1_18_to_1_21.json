@@ -1,0 +1,1470 @@
+{
+  "format_version": 1,
+  "id": "moa_toys_1_18_to_1_21",
+  "version": 1,
+  "required_mods": [
+    "moa_toys"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "moa_toys:p_abeja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:abeja"
+    },
+    {
+      "to": "moa_toys:p_ajolote_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ajoloteazul"
+    },
+    {
+      "to": "moa_toys:p_ajolote_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ajolotecafe"
+    },
+    {
+      "to": "moa_toys:p_ajolote_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ajolotecian"
+    },
+    {
+      "to": "moa_toys:p_ajolote_dorado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ajolotedorado"
+    },
+    {
+      "to": "moa_toys:p_ajolote_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ajoloterosa"
+    },
+    {
+      "to": "moa_toys:p_aldeano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeano"
+    },
+    {
+      "to": "moa_toys:p_aldeano_desierto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanodesierto"
+    },
+    {
+      "to": "moa_toys:p_aldeano_invierno",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanoinvierno"
+    },
+    {
+      "to": "moa_toys:p_aldeano_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanojungla"
+    },
+    {
+      "to": "moa_toys:p_aldeano_pantano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanopantano"
+    },
+    {
+      "to": "moa_toys:p_aldeano_sabana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanosabana"
+    },
+    {
+      "to": "moa_toys:p_aldeano_taiga",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aldeanotaiga"
+    },
+    {
+      "to": "moa_toys:p_aldeano_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aleanozombie"
+    },
+    {
+      "to": "moa_toys:p_alex",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:alex"
+    },
+    {
+      "to": "moa_toys:p_allay",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:allay"
+    },
+    {
+      "to": "moa_toys:p_arana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:arana"
+    },
+    {
+      "to": "moa_toys:p_arana_cueva",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aranadelascuevas"
+    },
+    {
+      "to": "moa_toys:p_jin_arana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:aranayesqueleto"
+    },
+    {
+      "to": "moa_toys:p_blaze",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:blaze"
+    },
+    {
+      "to": "moa_toys:p_bruja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:bruja"
+    },
+    {
+      "to": "moa_toys:p_burro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:burro"
+    },
+    {
+      "to": "moa_toys:p_cab_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballoblanco"
+    },
+    {
+      "to": "moa_toys:p_cab_blanco_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballoblanco_h"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafe"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafeosc"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_osc_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafeosc_c"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_osc_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafeosc_h"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_osc_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafeosc_m_1"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_osc_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafeosc_r"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafe_c"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafe_h"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafe_m"
+    },
+    {
+      "to": "moa_toys:p_cab_cafe_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocafe_r"
+    },
+    {
+      "to": "moa_toys:p_cab_castano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocastano"
+    },
+    {
+      "to": "moa_toys:p_cab_castano_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocastano_c"
+    },
+    {
+      "to": "moa_toys:p_cab_castano_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocastano_h"
+    },
+    {
+      "to": "moa_toys:p_cab_castano_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocastano_m"
+    },
+    {
+      "to": "moa_toys:p_cab_castano_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocastano_r"
+    },
+    {
+      "to": "moa_toys:p_cab_crema",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocrema"
+    },
+    {
+      "to": "moa_toys:p_cab_crema_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocrema_c"
+    },
+    {
+      "to": "moa_toys:p_cab_crema_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocrema_h"
+    },
+    {
+      "to": "moa_toys:p_cab_crema_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocrema_m"
+    },
+    {
+      "to": "moa_toys:p_cab_crema_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballocrema_r"
+    },
+    {
+      "to": "moa_toys:p_caballo_esqueleto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballoesqueleto"
+    },
+    {
+      "to": "moa_toys:p_jin_caballo_esqueleto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballoesqueletoyesqueleto"
+    },
+    {
+      "to": "moa_toys:p_cab_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballogris"
+    },
+    {
+      "to": "moa_toys:p_cab_gris_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballogris_c"
+    },
+    {
+      "to": "moa_toys:p_cab_gris_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballogris_h"
+    },
+    {
+      "to": "moa_toys:p_cab_gris_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballogris_m"
+    },
+    {
+      "to": "moa_toys:p_cab_gris_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballogris_r"
+    },
+    {
+      "to": "moa_toys:p_cab_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballonegro"
+    },
+    {
+      "to": "moa_toys:p_cab_negro_cop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballonegro_c"
+    },
+    {
+      "to": "moa_toys:p_cab_negro_holl",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballonegro_h"
+    },
+    {
+      "to": "moa_toys:p_cab_negro_man",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballonegro_m"
+    },
+    {
+      "to": "moa_toys:p_cab_negro_res",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:caballonegro_r"
+    },
+    {
+      "to": "moa_toys:p_cabra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:cabra"
+    },
+    {
+      "to": "moa_toys:p_calamar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:calamar"
+    },
+    {
+      "to": "moa_toys:p_calamar_brillante",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:calamarbrillante"
+    },
+    {
+      "to": "moa_toys:p_camello",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:camello"
+    },
+    {
+      "to": "moa_toys:p_cerdo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:cerdo"
+    },
+    {
+      "to": "moa_toys:p_champi_vaca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:champivaca"
+    },
+    {
+      "to": "moa_toys:p_conejo_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejoblanco"
+    },
+    {
+      "to": "moa_toys:p_conejo_blanco_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejoblancoynegro"
+    },
+    {
+      "to": "moa_toys:p_conejo_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejocafe"
+    },
+    {
+      "to": "moa_toys:p_conejo_castano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejocastano"
+    },
+    {
+      "to": "moa_toys:p_conejo_dorado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejodorado"
+    },
+    {
+      "to": "moa_toys:p_conejo_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:conejonegro"
+    },
+    {
+      "to": "moa_toys:p_creeper",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:creeper"
+    },
+    {
+      "to": "moa_toys:p_cubo_magma",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:cubodemagma"
+    },
+    {
+      "to": "moa_toys:p_delfin",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:delfin"
+    },
+    {
+      "to": "moa_toys:p_devastador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:devastador"
+    },
+    {
+      "to": "moa_toys:p_jin_devastador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:devastadorysaqueador"
+    },
+    {
+      "to": "moa_toys:p_ender_dragon",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:dragondelender"
+    },
+    {
+      "to": "moa_toys:p_enderman",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:enderman"
+    },
+    {
+      "to": "moa_toys:p_endermite",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:endermite"
+    },
+    {
+      "to": "moa_toys:p_esqueleto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:esqueleto"
+    },
+    {
+      "to": "moa_toys:p_esqueleto_glacial",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:esqueletoglacial"
+    },
+    {
+      "to": "moa_toys:p_esqueleto_wither",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:esqueletowither"
+    },
+    {
+      "to": "moa_toys:p_fantasma",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:fantasma"
+    },
+    {
+      "to": "moa_toys:p_gallina",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallina"
+    },
+    {
+      "to": "moa_toys:p_jin_ahogado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallinayahogado"
+    },
+    {
+      "to": "moa_toys:p_jin_aldeano_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallinayjinetealdeanozombie"
+    },
+    {
+      "to": "moa_toys:p_jin_piglin_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallinaypiglinzombie"
+    },
+    {
+      "to": "moa_toys:p_jin_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallinayzombie"
+    },
+    {
+      "to": "moa_toys:p_jin_zombie_momificado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gallinayzombiemomificado"
+    },
+    {
+      "to": "moa_toys:p_gato_atigrado_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatoatigrado"
+    },
+    {
+      "to": "moa_toys:p_gato_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatoblanco"
+    },
+    {
+      "to": "moa_toys:p_gato_britanico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatobritanico"
+    },
+    {
+      "to": "moa_toys:p_gato_calico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatocalico"
+    },
+    {
+      "to": "moa_toys:p_gato_jellie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatojellie"
+    },
+    {
+      "to": "moa_toys:p_gato_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatonegro"
+    },
+    {
+      "to": "moa_toys:p_gato_persa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatopersa"
+    },
+    {
+      "to": "moa_toys:p_gato_ragdoll",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatoragdoll"
+    },
+    {
+      "to": "moa_toys:p_gato_siames",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatosiames"
+    },
+    {
+      "to": "moa_toys:p_gato_tabby",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatotabby"
+    },
+    {
+      "to": "moa_toys:p_gato_tuxedo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:gatotuxedo"
+    },
+    {
+      "to": "moa_toys:p_ghast",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ghast"
+    },
+    {
+      "to": "moa_toys:p_golem_hierro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:golemdehierro"
+    },
+    {
+      "to": "moa_toys:p_golem_nieve",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:golemdenieve"
+    },
+    {
+      "to": "moa_toys:p_guardian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:guardian"
+    },
+    {
+      "to": "moa_toys:p_guardian_anciano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:guardiananciano"
+    },
+    {
+      "to": "moa_toys:p_hoglin",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:hoglin"
+    },
+    {
+      "to": "moa_toys:p_invocador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:invocador"
+    },
+    {
+      "to": "moa_toys:p_lavagante",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lavagante"
+    },
+    {
+      "to": "moa_toys:p_jin_lavagante",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lavaganteypiglinzombie"
+    },
+    {
+      "to": "moa_toys:p_lepisma",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lepisma"
+    },
+    {
+      "to": "moa_toys:p_llama_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:llamablanca"
+    },
+    {
+      "to": "moa_toys:p_llama_marron",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:llamacafe"
+    },
+    {
+      "to": "moa_toys:p_llama_crema",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:llamacrema"
+    },
+    {
+      "to": "moa_toys:p_llama_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_toys:llamagris"
+    },
+    {
+      "to": "moa_toys:p_lobo_palido",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_toys:lobo"
+    },
+    {
+      "to": "moa_toys:p_loro_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:loroazul"
+    },
+    {
+      "to": "moa_toys:p_loro_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lorocian"
+    },
+    {
+      "to": "moa_toys:p_loro_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lorogris"
+    },
+    {
+      "to": "moa_toys:p_loro_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:lororojo"
+    },
+    {
+      "to": "moa_toys:p_loro_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:loroverde"
+    },
+    {
+      "to": "moa_toys:p_mula",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:mula"
+    },
+    {
+      "to": "moa_toys:p_murcielago",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_toys:murcielago"
+    },
+    {
+      "to": "moa_toys:p_ocelote",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ocelote"
+    },
+    {
+      "to": "moa_toys:p_oso_polar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:osopolar"
+    },
+    {
+      "to": "moa_toys:p_oveja_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejaamarilla"
+    },
+    {
+      "to": "moa_toys:p_oveja_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejaazul"
+    },
+    {
+      "to": "moa_toys:p_oveja_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejaazulclara"
+    },
+    {
+      "to": "moa_toys:p_oveja_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejablanca"
+    },
+    {
+      "to": "moa_toys:p_oveja_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_toys:ovejacafe"
+    },
+    {
+      "to": "moa_toys:p_oveja_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejacian"
+    },
+    {
+      "to": "moa_toys:p_oveja_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejagris"
+    },
+    {
+      "to": "moa_toys:p_oveja_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejagrisclara"
+    },
+    {
+      "to": "moa_toys:p_oveja_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejamagenta"
+    },
+    {
+      "to": "moa_toys:p_oveja_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejamorada"
+    },
+    {
+      "to": "moa_toys:p_oveja_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejanaranja"
+    },
+    {
+      "to": "moa_toys:p_oveja_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejanegra"
+    },
+    {
+      "to": "moa_toys:p_oveja_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejaroja"
+    },
+    {
+      "to": "moa_toys:p_oveja_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejarosa"
+    },
+    {
+      "to": "moa_toys:p_oveja_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_toys:ovejaverde"
+    },
+    {
+      "to": "moa_toys:p_oveja_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ovejaverdelima"
+    },
+    {
+      "to": "moa_toys:p_panda",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:panda"
+    },
+    {
+      "to": "moa_toys:p_piglin",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:piglin"
+    },
+    {
+      "to": "moa_toys:p_piglin_bruto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:piglinbruto"
+    },
+    {
+      "to": "moa_toys:p_piglin_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:piglinzombie"
+    },
+    {
+      "to": "moa_toys:p_rana_calida",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ranacalida"
+    },
+    {
+      "to": "moa_toys:p_rana_helada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ranahelada"
+    },
+    {
+      "to": "moa_toys:p_rana_templada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:ranatemplada"
+    },
+    {
+      "to": "moa_toys:p_saqueador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:saqueador"
+    },
+    {
+      "to": "moa_toys:p_shulker",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:shulker"
+    },
+    {
+      "to": "moa_toys:p_slime",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_toys:slime"
+    },
+    {
+      "to": "moa_toys:p_sniffer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:sniffer"
+    },
+    {
+      "to": "moa_toys:p_steve",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:steve"
+    },
+    {
+      "to": "moa_toys:p_tortuga_marina",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:tortugamarina"
+    },
+    {
+      "to": "moa_toys:p_vaca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:vaca"
+    },
+    {
+      "to": "moa_toys:p_vendedor_ambulante",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:vendedorambulante"
+    },
+    {
+      "to": "moa_toys:p_vex",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_toys:vex"
+    },
+    {
+      "to": "moa_toys:p_vindicador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:vindicador"
+    },
+    {
+      "to": "moa_toys:p_warden",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:warden"
+    },
+    {
+      "to": "moa_toys:p_wither",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:wither"
+    },
+    {
+      "to": "moa_toys:p_zoglin",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zoglin"
+    },
+    {
+      "to": "moa_toys:p_zombie",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zombie"
+    },
+    {
+      "to": "moa_toys:p_ahogado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zombieahogado"
+    },
+    {
+      "to": "moa_toys:p_zombie_momificado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zombiemomificado"
+    },
+    {
+      "to": "moa_toys:p_zorro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zorro"
+    },
+    {
+      "to": "moa_toys:p_zorro_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_toys:zorroblanco"
+    }
+  ]
+}

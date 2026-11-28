@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "id": "crimeadditions_resources_and_sewage",
+  "version": 1,
+  "required_mods": [
+    "crimeadditions"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "thermal:apatite_ore",
+      "to": "crimeadditions:apatite_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "thermal:deepslate_apatite_ore",
+      "to": "crimeadditions:deepslate_apatite_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "thermal:niter_ore",
+      "to": "crimeadditions:niter_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "thermal:deepslate_niter_ore",
+      "to": "crimeadditions:deepslate_niter_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "tconstruct:earth_slime_fluid",
+      "to": "crimeadditions:sewage",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      },
+      "metadata": {
+        "evidence": "Both blocks use LiquidBlock LEVEL 0..15: 0 source, 1..7 flowing, 8..15 falling. No block entity."
+      }
+    }
+  ]
+}

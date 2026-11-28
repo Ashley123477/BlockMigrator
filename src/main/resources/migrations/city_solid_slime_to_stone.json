@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "id": "city_solid_slime_to_stone",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "description": "Approved solid slime terrain replacement. Does not replace fluids or crystal decorations.",
+  "rules": [
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:earth_congealed_slime"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:sky_congealed_slime"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:ichor_congealed_slime"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:blood_congealed_slime"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:ender_congealed_slime"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:earth_vanilla_slime_grass"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:ender_vanilla_slime_grass"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:ichor_slime_dirt"
+    },
+    {
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:ender_slime_dirt"
+    }
+  ]
+}

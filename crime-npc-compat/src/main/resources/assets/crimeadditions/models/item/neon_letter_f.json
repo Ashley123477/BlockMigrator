@@ -1,0 +1,95 @@
+{
+  "parent": "crimeadditions:block/neon_letter_f_white",
+  "overrides": [
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 1
+      },
+      "model": "crimeadditions:block/neon_letter_f_orange"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 2
+      },
+      "model": "crimeadditions:block/neon_letter_f_magenta"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 3
+      },
+      "model": "crimeadditions:block/neon_letter_f_light_blue"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 4
+      },
+      "model": "crimeadditions:block/neon_letter_f_yellow"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 5
+      },
+      "model": "crimeadditions:block/neon_letter_f_lime"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 6
+      },
+      "model": "crimeadditions:block/neon_letter_f_pink"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 7
+      },
+      "model": "crimeadditions:block/neon_letter_f_gray"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 8
+      },
+      "model": "crimeadditions:block/neon_letter_f_light_gray"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 9
+      },
+      "model": "crimeadditions:block/neon_letter_f_cyan"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 10
+      },
+      "model": "crimeadditions:block/neon_letter_f_purple"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 11
+      },
+      "model": "crimeadditions:block/neon_letter_f_blue"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 12
+      },
+      "model": "crimeadditions:block/neon_letter_f_brown"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 13
+      },
+      "model": "crimeadditions:block/neon_letter_f_green"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 14
+      },
+      "model": "crimeadditions:block/neon_letter_f_red"
+    },
+    {
+      "predicate": {
+        "crimeadditions:neon_color": 15
+      },
+      "model": "crimeadditions:block/neon_letter_f_black"
+    }
+  ]
+}

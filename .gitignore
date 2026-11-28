@@ -1,0 +1,83 @@
+# Gradle
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# IntelliJ IDEA
+.idea/
+out/
+!**/src/**/out/
+*.iml
+*.ipr
+*.iws
+.run/
+
+# Eclipse
+bin/
+!**/src/**/bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+.factorypath
+.apt_generated/
+eclipse/
+.eclipse/
+
+# VS Code / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Minecraft run folders and logs
+run/
+run-*/
+logs/
+*.log
+.mixin.out/
+**/src/generated/**/.cache/
+
+# Compiled jars (the Gradle wrapper jar is whitelisted above)
+*.jar
+jars/
+!/gradle/wrapper/gradle-wrapper.jar
+
+# Secrets and local settings
+.env
+.env.*
+*.token
+local.properties
+gradle-local.properties
+
+# Local tooling
+.qwen-logs/
+qwen-tmp/
+__pycache__/
+*.pyc
+*.exe
+
+# Workspace material that is not part of the mod source
+/reports/
+/outputs/
+/verification/
+/debug/
+/quest-compat/
+/customnpcs/
+/config/
+/defaultconfigs/
+/pack-overrides/
+/patchouli_books/
+/patchouli_data.json
+/tools/
+/*.txt
+/*.md
+!/README.md
+!/CHANGELOG.md
+!/LICENSE*
+!/TEMPLATE_LICENSE.txt
+
+# Third-party neon letter textures (kept local only)
+/crime-npc-compat/src/main/resources/assets/crimeadditions/textures/block/legacy_neon/
+*.stackdump

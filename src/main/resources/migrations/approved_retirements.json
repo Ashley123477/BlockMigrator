@@ -1,0 +1,195 @@
+{
+  "format_version": 1,
+  "id": "approved_retirements",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "rules": [
+    {
+      "from": "ashleyscrimeadditions:reaction_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_access_port",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_casing",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_control_rod",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_coolant_port",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_fuel_rod",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_glass",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "biggerreactors:reactor_terminal",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:acacia_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:birch_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:buddycard_booster_box_base",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:buddycard_booster_box_end",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:buddycard_booster_box_mystery",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:buddycard_booster_box_nether",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:buddysteel_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:crimson_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:crimson_luminis_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:dark_oak_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:deepslate_luminis_ore",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:jungle_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:kinetic_chamber",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:luminis_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:luminis_crystal_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:luminis_ore",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:luminis_panels",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:oak_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:spruce_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:void_zylex_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:warped_card_display",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "buddycards:zylex_block",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "waterframes:frame",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    }
+  ]
+}

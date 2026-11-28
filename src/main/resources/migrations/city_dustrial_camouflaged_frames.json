@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "id": "city_dustrial_camouflaged_frames",
+  "version": 1,
+  "required_mods": [
+    "framedblocks",
+    "chipped",
+    "immersiveengineering"
+  ],
+  "strict": true,
+  "description": "Preserve stair/trapdoor orientation and hand operation; create modern FramedBlocks camo entities transactionally rather than empty frames.",
+  "rules": [
+    {
+      "to": "framedblocks:framed_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:padded_trapdoor",
+      "metadata": {
+        "camouflage_block": "chipped:harsh_quilted_white_wool"
+      }
+    },
+    {
+      "to": "framedblocks:framed_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:mini_padded_stairs",
+      "metadata": {
+        "camouflage_block": "chipped:harsh_quilted_white_wool"
+      }
+    },
+    {
+      "to": "framedblocks:framed_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:sheet_metal_plating_stairs",
+      "metadata": {
+        "camouflage_block": "immersiveengineering:sheetmetal_steel"
+      }
+    }
+  ]
+}

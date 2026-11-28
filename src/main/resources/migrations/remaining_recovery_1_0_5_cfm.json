@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_cfm",
+  "version": 1,
+  "required_mods": [
+    "cfm"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "cfm:trampoline",
+      "to": "cfm:blue_trampoline",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Modern coloured trampoline counterpart."
+      }
+    }
+  ]
+}

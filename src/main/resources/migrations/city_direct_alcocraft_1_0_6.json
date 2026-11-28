@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "id": "city_direct_alcocraft_1_0_6",
+  "version": 1,
+  "required_mods": ["alcocraftplus"],
+  "strict": true,
+  "rules": [
+    {"from": "alcocraft:spruce_mug_block_empty", "to": "alcocraftplus:mug", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "Successor placed empty mug; same north/east/south/west model rotations."}},
+    {"from": "alcocraft:spruce_mug_block_ice_beer", "to": "alcocraftplus:ice_beer", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "Successor placed ice beer; same drink and facing schema."}}
+  ]
+}

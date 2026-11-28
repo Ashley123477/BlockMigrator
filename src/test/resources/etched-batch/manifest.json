@@ -1,0 +1,57 @@
+[
+  {
+    "source": "region/r.-1.0.mca",
+    "record": 673,
+    "fixture": "r.-1.0-673.nbt"
+  },
+  {
+    "source": "region/r.-1.1.mca",
+    "record": 717,
+    "fixture": "r.-1.1-717.nbt"
+  },
+  {
+    "source": "region/r.-2.-2.mca",
+    "record": 825,
+    "fixture": "r.-2.-2-825.nbt"
+  },
+  {
+    "source": "region/r.-2.-2.mca",
+    "record": 831,
+    "fixture": "r.-2.-2-831.nbt"
+  },
+  {
+    "source": "region/r.-2.0.mca",
+    "record": 671,
+    "fixture": "r.-2.0-671.nbt"
+  },
+  {
+    "source": "region/r.-2.0.mca",
+    "record": 755,
+    "fixture": "r.-2.0-755.nbt"
+  },
+  {
+    "source": "region/r.-2.0.mca",
+    "record": 756,
+    "fixture": "r.-2.0-756.nbt"
+  },
+  {
+    "source": "region/r.-2.0.mca",
+    "record": 848,
+    "fixture": "r.-2.0-848.nbt"
+  },
+  {
+    "source": "region/r.-2.0.mca",
+    "record": 853,
+    "fixture": "r.-2.0-853.nbt"
+  },
+  {
+    "source": "region/r.0.0.mca",
+    "record": 805,
+    "fixture": "r.0.0-805.nbt"
+  },
+  {
+    "source": "region/r.0.0.mca",
+    "record": 836,
+    "fixture": "r.0.0-836.nbt"
+  }
+]

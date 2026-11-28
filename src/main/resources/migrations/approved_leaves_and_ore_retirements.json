@@ -1,0 +1,44 @@
+{
+  "format_version": 1,
+  "id": "approved_leaves_and_ore_retirements",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "rules": [
+    {
+      "from": "quark:pink_blossom_leaves",
+      "to": "minecraft:cherry_leaves",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "persistent",
+          "distance"
+        ],
+        "defaults": {
+          "persistent": "true",
+          "distance": "7"
+        }
+      }
+    },
+    {
+      "from": "roadstuff:bitumen_ore",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "thermal:cinnabar_ore",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "thermal:deepslate_cinnabar_ore",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    }
+  ]
+}

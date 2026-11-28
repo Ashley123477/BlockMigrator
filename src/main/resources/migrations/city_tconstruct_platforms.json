@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "id": "city_tconstruct_platforms",
+  "version": 1,
+  "required_mods": [
+    "immersiveengineering",
+    "createdeco"
+  ],
+  "strict": true,
+  "description": "Industrial walkable mesh: iron uses steel scaffolding; gold uses gold-colored brass catwalk (thinner shape).",
+  "rules": [
+    {
+      "to": "immersiveengineering:steel_scaffolding_standard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:iron_platform"
+    },
+    {
+      "to": "createdeco:brass_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "tconstruct:gold_platform"
+    }
+  ]
+}

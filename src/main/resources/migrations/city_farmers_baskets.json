@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "id": "city_farmers_baskets",
+  "version": 1,
+  "required_mods": ["farmersdelight"],
+  "strict": true,
+  "description": "Basket renamed to wooden basket. Six-way facing retained; block entity remains farmersdelight:basket, with Items converted to modern stacks and slots retained.",
+  "rules": [{
+    "from": "farmersdelight:basket",
+    "to": "farmersdelight:wooden_basket",
+    "action": "migrate",
+    "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+    "properties": {"auto_preserve": true},
+    "metadata": {"allow_existing_source": true, "evidence": "Installed Farmer's Delight retains the basket alias; explicitly approved conversion to wooden_basket must also operate when that alias is registered."}
+  }]
+}

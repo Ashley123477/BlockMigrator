@@ -1,0 +1,15 @@
+{
+  "format_version":1,
+  "id":"approved_backpack_retirements",
+  "version":1,
+  "required_mods":[],
+  "strict":true,
+  "rules":[
+    {"from":"sophisticatedbackpacks:backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}},
+    {"from":"sophisticatedbackpacks:copper_backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}},
+    {"from":"sophisticatedbackpacks:iron_backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}},
+    {"from":"sophisticatedbackpacks:gold_backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}},
+    {"from":"sophisticatedbackpacks:diamond_backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}},
+    {"from":"sophisticatedbackpacks:netherite_backpack","to":"minecraft:air","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE","metadata":{"allow_existing_source":true}}
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "id": "city_hemp_legacy_properties",
+  "version": 1,
+  "required_mods": [
+    "immersiveengineering"
+  ],
+  "strict": true,
+  "description": "Map legacy hemp growth enum to native age and half; native upper hemp uses maximum age four.",
+  "rules": [
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "bottom0"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "0",
+          "half": "lower"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    },
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "bottom1"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "1",
+          "half": "lower"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    },
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "bottom2"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "2",
+          "half": "lower"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    },
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "bottom3"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "3",
+          "half": "lower"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    },
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "bottom4"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "4",
+          "half": "lower"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    },
+    {
+      "to": "immersiveengineering:hemp",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "growth": "top0"
+      },
+      "properties": {
+        "remove": [
+          "growth"
+        ],
+        "defaults": {
+          "age": "4",
+          "half": "upper"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "immersiveengineering:hemp"
+    }
+  ]
+}

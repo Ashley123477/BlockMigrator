@@ -1,0 +1,192 @@
+{
+  "format_version": 1,
+  "id": "city_crimeadditions_cultivation",
+  "version": 1,
+  "required_mods": [
+    "crimeadditions"
+  ],
+  "strict": true,
+  "description": "CrimeAdditions 1.0.6 ports cultivation crates, cakes and charged soil; preserves bites/charged. Potion cake entity handled separately.",
+  "rules": [
+    {
+      "to": "crimeadditions:amaranth_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:amaranth_block"
+    },
+    {
+      "to": "crimeadditions:barley_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:barley_block"
+    },
+    {
+      "to": "crimeadditions:bell_pepper_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:bell_pepper_block"
+    },
+    {
+      "to": "crimeadditions:coffee_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:coffee_block"
+    },
+    {
+      "to": "crimeadditions:corn_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:corn_block"
+    },
+    {
+      "to": "crimeadditions:eggplant_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:eggplant_block"
+    },
+    {
+      "to": "crimeadditions:flax_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:flax_block"
+    },
+    {
+      "to": "crimeadditions:green_bean_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:green_bean_block"
+    },
+    {
+      "to": "crimeadditions:hops_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:hops_block"
+    },
+    {
+      "to": "crimeadditions:onion_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:onion_block"
+    },
+    {
+      "to": "crimeadditions:peanut_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:peanut_block"
+    },
+    {
+      "to": "crimeadditions:radish_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:radish_block"
+    },
+    {
+      "to": "crimeadditions:rice_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:rice_block"
+    },
+    {
+      "to": "crimeadditions:sadiroot_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:sadiroot_block"
+    },
+    {
+      "to": "crimeadditions:spinach_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:spinach_block"
+    },
+    {
+      "to": "crimeadditions:strawberry_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:strawberry_block"
+    },
+    {
+      "to": "crimeadditions:tea_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:tea_block"
+    },
+    {
+      "to": "crimeadditions:tomato_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:tomato_block"
+    },
+    {
+      "to": "crimeadditions:apple_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:apple_block"
+    },
+    {
+      "to": "crimeadditions:bamboo_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:bamboo_block"
+    },
+    {
+      "to": "crimeadditions:beetroot_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:beetroot_block"
+    },
+    {
+      "to": "crimeadditions:carrot_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:carrot_block"
+    },
+    {
+      "to": "crimeadditions:potato_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:potato_block"
+    },
+    {
+      "to": "crimeadditions:sugar_cane_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:sugar_cane_block"
+    },
+    {
+      "to": "crimeadditions:carrot_cake",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:carrot_cake"
+    },
+    {
+      "to": "crimeadditions:chocolate_cake",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:chocolate_cake"
+    },
+    {
+      "to": "crimeadditions:spice_cake",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:spice_cake"
+    },
+    {
+      "to": "crimeadditions:potion_cake",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:potion_cake"
+    },
+    {
+      "to": "crimeadditions:phytosoil",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:phytosoil"
+    },
+    {
+      "to": "crimeadditions:phytosoil_tilled",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "thermal:phytosoil_tilled"
+    }
+  ]
+}

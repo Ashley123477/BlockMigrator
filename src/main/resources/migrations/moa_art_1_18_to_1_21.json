@@ -1,0 +1,1362 @@
+{
+  "format_version": 1,
+  "id": "moa_art_1_18_to_1_21",
+  "version": 1,
+  "required_mods": [
+    "moa_art"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "moa_art:acuarelas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:acuarelas"
+    },
+    {
+      "to": "moa_art:aerosol_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolamarillo"
+    },
+    {
+      "to": "moa_art:aerosol_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolazul"
+    },
+    {
+      "to": "moa_art:aerosol_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolazulclaro"
+    },
+    {
+      "to": "moa_art:aerosol_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolblanco"
+    },
+    {
+      "to": "moa_art:aerosol_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolcafe"
+    },
+    {
+      "to": "moa_art:aerosol_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolcian"
+    },
+    {
+      "to": "moa_art:aerosol_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolgris"
+    },
+    {
+      "to": "moa_art:aerosol_gris_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolgrisclaro"
+    },
+    {
+      "to": "moa_art:aerosol_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolmagenta"
+    },
+    {
+      "to": "moa_art:aerosol_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolmorado"
+    },
+    {
+      "to": "moa_art:aerosol_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolnaranja"
+    },
+    {
+      "to": "moa_art:aerosol_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolnegro"
+    },
+    {
+      "to": "moa_art:aerosol_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolrojo"
+    },
+    {
+      "to": "moa_art:aerosol_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolrosa"
+    },
+    {
+      "to": "moa_art:aerosol_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolverde"
+    },
+    {
+      "to": "moa_art:aerosol_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:aerosolverdelima"
+    },
+    {
+      "to": "moa_art:amplificador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:amplificador"
+    },
+    {
+      "to": "moa_art:arpa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:arpa"
+    },
+    {
+      "to": "moa_art:banyo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:banyo"
+    },
+    {
+      "to": "moa_art:bateria_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriaamarilla"
+    },
+    {
+      "to": "moa_art:bateria_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriaazul"
+    },
+    {
+      "to": "moa_art:bateria_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:bateriaazulclara"
+    },
+    {
+      "to": "moa_art:bateria_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriablanca"
+    },
+    {
+      "to": "moa_art:bateria_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriacafe"
+    },
+    {
+      "to": "moa_art:bateria_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriacian"
+    },
+    {
+      "to": "moa_art:bateria_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriagris"
+    },
+    {
+      "to": "moa_art:bateria_gris_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:bateriagrisclaro"
+    },
+    {
+      "to": "moa_art:bateria_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriamagenta"
+    },
+    {
+      "to": "moa_art:bateria_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriamorada"
+    },
+    {
+      "to": "moa_art:bateria_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:baterianaranja"
+    },
+    {
+      "to": "moa_art:bateria_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:baterianegra"
+    },
+    {
+      "to": "moa_art:bateria_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriaroja"
+    },
+    {
+      "to": "moa_art:bateria_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriarosa"
+    },
+    {
+      "to": "moa_art:bateria_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriaverde"
+    },
+    {
+      "to": "moa_art:bateria_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:bateriaverdelima"
+    },
+    {
+      "to": "moa_art:caballete",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:caballete"
+    },
+    {
+      "to": "moa_art:c_la_mona_lisa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballeteconlamonalisa"
+    },
+    {
+      "to": "moa_art:c_el_grito",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballeteelgrito"
+    },
+    {
+      "to": "moa_art:c_gotico_estadounidinse",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballetegoticoestadounidense"
+    },
+    {
+      "to": "moa_art:c_la_joven_de_la_perla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballetelajovendelaperla"
+    },
+    {
+      "to": "moa_art:c_la_noche_estrellada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballetelanocheestrellada"
+    },
+    {
+      "to": "moa_art:c_lienzo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballetelienzo"
+    },
+    {
+      "to": "moa_art:c_serenata_mexicana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:caballeteserenatamexicana"
+    },
+    {
+      "to": "moa_art:camara_cine",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:camaradecine"
+    },
+    {
+      "to": "moa_art:claqueta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:claqueta"
+    },
+    {
+      "to": "moa_art:e_buda",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturabuda"
+    },
+    {
+      "to": "moa_art:e_chac_mool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturachacmool"
+    },
+    {
+      "to": "moa_art:e_dragon_chino",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturadragonchino"
+    },
+    {
+      "to": "moa_art:e_el_david",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_art:esculturaeldavid"
+    },
+    {
+      "to": "moa_art:e_el_discobolo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturaeldiscobolo"
+    },
+    {
+      "to": "moa_art:e_el_pensador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturaelpensador"
+    },
+    {
+      "to": "moa_art:e_jesus_crucificado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturajesuscrucificado"
+    },
+    {
+      "to": "moa_art:e_victoria_samotracia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturalavictoriodesamotracia"
+    },
+    {
+      "to": "moa_art:e_mujer_jarra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturamujerconjarra"
+    },
+    {
+      "to": "moa_art:e_venus_milo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:esculturavenusdemilo"
+    },
+    {
+      "to": "moa_art:fonografo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:fonografo"
+    },
+    {
+      "to": "moa_art:gafas_3_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:gafas_3d"
+    },
+    {
+      "to": "moa_art:guitarra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:guitarra"
+    },
+    {
+      "to": "moa_art:ge_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaamarilla"
+    },
+    {
+      "to": "moa_art:ge_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaazul"
+    },
+    {
+      "to": "moa_art:ge_azul_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaazulclara"
+    },
+    {
+      "to": "moa_art:ge_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricablanca"
+    },
+    {
+      "to": "moa_art:ge_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricacafe"
+    },
+    {
+      "to": "moa_art:ge_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricacian"
+    },
+    {
+      "to": "moa_art:ge_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricagris"
+    },
+    {
+      "to": "moa_art:ge_gris_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricagrisclara"
+    },
+    {
+      "to": "moa_art:ge_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricamagenta"
+    },
+    {
+      "to": "moa_art:ge_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricamorada"
+    },
+    {
+      "to": "moa_art:ge_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricanaranja"
+    },
+    {
+      "to": "moa_art:ge_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricanegra"
+    },
+    {
+      "to": "moa_art:ge_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaroja"
+    },
+    {
+      "to": "moa_art:ge_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricarosa"
+    },
+    {
+      "to": "moa_art:ge_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaverde"
+    },
+    {
+      "to": "moa_art:ge_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:guitarraelectricaverdelima"
+    },
+    {
+      "to": "moa_art:hilo_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloamarillo"
+    },
+    {
+      "to": "moa_art:hilo_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloazul"
+    },
+    {
+      "to": "moa_art:hilo_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloazulclaro"
+    },
+    {
+      "to": "moa_art:hilo_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloblanco"
+    },
+    {
+      "to": "moa_art:hilo_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilocafe"
+    },
+    {
+      "to": "moa_art:hilo_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilocian"
+    },
+    {
+      "to": "moa_art:hilo_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilogris"
+    },
+    {
+      "to": "moa_art:hilo_gris_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilogrisclaro"
+    },
+    {
+      "to": "moa_art:hilo_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilomagenta"
+    },
+    {
+      "to": "moa_art:hilo_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilomorado"
+    },
+    {
+      "to": "moa_art:hilo_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilonaranja"
+    },
+    {
+      "to": "moa_art:hilo_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilonegro"
+    },
+    {
+      "to": "moa_art:hilo_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilorojo"
+    },
+    {
+      "to": "moa_art:hilo_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hilorosa"
+    },
+    {
+      "to": "moa_art:hilo_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloverde"
+    },
+    {
+      "to": "moa_art:hilo_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:hiloverdelima"
+    },
+    {
+      "to": "moa_art:lienzo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:lienzo"
+    },
+    {
+      "to": "moa_art:maniqui",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:maniqui"
+    },
+    {
+      "to": "moa_art:maquina_coser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:maquinadecoser"
+    },
+    {
+      "to": "moa_art:maquina_discos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:maquinadediscos"
+    },
+    {
+      "to": "moa_art:martillo_cincel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:martilloycincel"
+    },
+    {
+      "to": "moa_art:mezclador_dj",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:mezcladordj"
+    },
+    {
+      "to": "moa_art:microfono",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:microfono"
+    },
+    {
+      "to": "moa_art:microfono_pedestal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:microfonoenpedestal"
+    },
+    {
+      "to": "moa_art:paleta_pintura",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:paletadepintura"
+    },
+    {
+      "to": "moa_art:p_el_grito",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pelgrito"
+    },
+    {
+      "to": "moa_art:p_gotico_estadounidense",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pgoticoestadounidense"
+    },
+    {
+      "to": "moa_art:piano_cola",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:pianodecola"
+    },
+    {
+      "to": "moa_art:pinceles_agua",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:pincelesenagua"
+    },
+    {
+      "to": "moa_art:pintura_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaamarilla"
+    },
+    {
+      "to": "moa_art:pintura_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaazul"
+    },
+    {
+      "to": "moa_art:pintura_azul_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaazulclara"
+    },
+    {
+      "to": "moa_art:pintura_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturablanca"
+    },
+    {
+      "to": "moa_art:pintura_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturacafe"
+    },
+    {
+      "to": "moa_art:pintura_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturacian"
+    },
+    {
+      "to": "moa_art:pintura_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturagris"
+    },
+    {
+      "to": "moa_art:pintura_gris_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturagrisclara"
+    },
+    {
+      "to": "moa_art:pintura_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturamagenta"
+    },
+    {
+      "to": "moa_art:pintura_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturamorada"
+    },
+    {
+      "to": "moa_art:pintura_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturanaranja"
+    },
+    {
+      "to": "moa_art:pintura_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturanegra"
+    },
+    {
+      "to": "moa_art:pintura_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaroja"
+    },
+    {
+      "to": "moa_art:pintura_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturarosa"
+    },
+    {
+      "to": "moa_art:pintura_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaverde"
+    },
+    {
+      "to": "moa_art:pintura_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pinturaverdelima"
+    },
+    {
+      "to": "moa_art:p_la_joven_de_la_perla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:plajovendelaperla"
+    },
+    {
+      "to": "moa_art:p_la_mona_lisa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:plamonalisa"
+    },
+    {
+      "to": "moa_art:p_la_noche_estrellada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:planocheestrellada"
+    },
+    {
+      "to": "moa_art:premio_grammy",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:premiogrammy"
+    },
+    {
+      "to": "moa_art:premio_oscar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:premiooscar"
+    },
+    {
+      "to": "moa_art:p_serenata_mexicana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:pserenatamexicana"
+    },
+    {
+      "to": "moa_art:reflector",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:reflector"
+    },
+    {
+      "to": "moa_art:rollo_cine",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:rollodepelicula"
+    },
+    {
+      "to": "moa_art:rollos_cine",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_art:rollosdepelicula"
+    },
+    {
+      "to": "moa_art:silla_director",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_art:silladedirector"
+    },
+    {
+      "to": "moa_art:tambor_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamboramarillo"
+    },
+    {
+      "to": "moa_art:tambor_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborazul"
+    },
+    {
+      "to": "moa_art:tambor_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborazulclaro"
+    },
+    {
+      "to": "moa_art:tambor_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborblanco"
+    },
+    {
+      "to": "moa_art:tambor_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborcafe"
+    },
+    {
+      "to": "moa_art:tambor_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborcian"
+    },
+    {
+      "to": "moa_art:tambor_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborgris"
+    },
+    {
+      "to": "moa_art:tambor_gris_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborgrisclaro"
+    },
+    {
+      "to": "moa_art:tambor_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tambormagenta"
+    },
+    {
+      "to": "moa_art:tambor_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tambormorado"
+    },
+    {
+      "to": "moa_art:tambor_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tambornaranja"
+    },
+    {
+      "to": "moa_art:tambor_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tambornegro"
+    },
+    {
+      "to": "moa_art:tambor_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborrojo"
+    },
+    {
+      "to": "moa_art:tambor_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborrosa"
+    },
+    {
+      "to": "moa_art:tambor_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborverde"
+    },
+    {
+      "to": "moa_art:tambor_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tamborverdelima"
+    },
+    {
+      "to": "moa_art:teclado_musical",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tecladomusical"
+    },
+    {
+      "to": "moa_art:tijeras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:tijeras"
+    },
+    {
+      "to": "moa_art:mezclador_dj",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed tabletop turntable replaced by tabletop DJ mixer (appearance/function differ)"
+      },
+      "from": "moa_decor_art:tocadiscos"
+    },
+    {
+      "to": "moa_art:violin",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_art:violin"
+    }
+  ]
+}

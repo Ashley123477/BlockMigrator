@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "id": "city_moved_amendments_decor",
+  "version": 1,
+  "required_mods": [
+    "amendments"
+  ],
+  "strict": true,
+  "description": "Features moved to Amendments. Pot -> Mimic held-state data and vanilla banner pattern DFU; actual target entity lookup.",
+  "rules": [
+    {
+      "to": "amendments:hanging_flower_pot",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:hanging_flower_pot"
+    },
+    {
+      "to": "amendments:ceiling_banner_white",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_white"
+    },
+    {
+      "to": "amendments:ceiling_banner_orange",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_orange"
+    },
+    {
+      "to": "amendments:ceiling_banner_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_magenta"
+    },
+    {
+      "to": "amendments:ceiling_banner_light_blue",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_light_blue"
+    },
+    {
+      "to": "amendments:ceiling_banner_yellow",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_yellow"
+    },
+    {
+      "to": "amendments:ceiling_banner_lime",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_lime"
+    },
+    {
+      "to": "amendments:ceiling_banner_pink",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_pink"
+    },
+    {
+      "to": "amendments:ceiling_banner_gray",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_gray"
+    },
+    {
+      "to": "amendments:ceiling_banner_light_gray",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_light_gray"
+    },
+    {
+      "to": "amendments:ceiling_banner_cyan",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_cyan"
+    },
+    {
+      "to": "amendments:ceiling_banner_purple",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_purple"
+    },
+    {
+      "to": "amendments:ceiling_banner_blue",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_blue"
+    },
+    {
+      "to": "amendments:ceiling_banner_brown",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_brown"
+    },
+    {
+      "to": "amendments:ceiling_banner_green",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_green"
+    },
+    {
+      "to": "amendments:ceiling_banner_red",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_red"
+    },
+    {
+      "to": "amendments:ceiling_banner_black",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:ceiling_banner_black"
+    }
+  ]
+}

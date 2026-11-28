@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "id": "city_legacy_cannabis_retirement",
+  "version": 1,
+  "required_mods": [
+    "calemicrime"
+  ],
+  "strict": true,
+  "description": "Approved clean-launch removal of legacy cannabis with age data and no strain genetics; modern plants are untouched.",
+  "rules": [
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "0"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "1"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "2"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "3"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "4"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "5"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "6"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    },
+    {
+      "from": "calemicrime:cannabis",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "age": "7"
+      },
+      "properties": {
+        "auto_preserve": false
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Owner approved removal of all legacy age-based roots and upper sections for clean launch; modern stage-based cannabis never matches."
+      }
+    }
+  ]
+}

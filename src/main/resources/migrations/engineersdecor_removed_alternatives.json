@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "id": "engineersdecor_removed_alternatives",
+  "version": 1,
+  "required_mods": [
+    "immersive_engineer_decor_controls_tool_reforged",
+    "immersiveengineering"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_caution",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:sign_factoryarea"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_caution",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:sign_mindstep"
+    },
+    {
+      "to": "immersiveengineering:slab_treated_wood_horizontal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:treated_wood_broad_windowsill",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "minecraft:ladder",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:treated_wood_ladder"
+    },
+    {
+      "to": "immersiveengineering:treated_window",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:treated_wood_window"
+    },
+    {
+      "to": "immersiveengineering:slab_treated_wood_horizontal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Removed Engineer Decor block; nearest surviving sign/window/sill/ladder"
+      },
+      "from": "engineersdecor:treated_wood_windowsill",
+      "properties": {
+        "defaults": {
+          "type": "bottom"
+        }
+      }
+    }
+  ]
+}

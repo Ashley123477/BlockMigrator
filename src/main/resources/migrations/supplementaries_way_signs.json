@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "id": "supplementaries_way_signs",
+  "version": 1,
+  "required_mods": ["supplementaries"],
+  "strict": true,
+  "rules": [{
+    "from": "supplementaries:sign_post",
+    "to": "supplementaries:way_sign",
+    "action": "migrate",
+    "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+  }]
+}

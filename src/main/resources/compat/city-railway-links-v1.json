@@ -1,0 +1,485 @@
+{
+  "sourceSHA256": "3cca4079a9821e94f7542158d897bb819c0f022947ca2f9c92a75bb0a2baa831",
+  "points": [
+    {
+      "type": "create:station",
+      "id": "0f7a0c1f-0d54-49b3-a40b-ec967c77c636",
+      "position": [
+        -469,
+        53,
+        136
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            -960,
+            116,
+            281
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            -928,
+            116,
+            281
+          ]
+        }
+      ],
+      "distance": 11.5,
+      "name": "Track Station"
+    },
+    {
+      "type": "create:station",
+      "id": "ecdac593-613b-4a46-93b7-a96e26352e1a",
+      "position": [
+        26,
+        53,
+        354
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            64,
+            108,
+            695
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            54,
+            108,
+            695
+          ]
+        }
+      ],
+      "distance": 4.5,
+      "name": "Track Station"
+    },
+    {
+      "type": "create:station",
+      "id": "eae845ba-56b4-49eb-963c-abf49985ab65",
+      "position": [
+        18,
+        41,
+        454
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            64,
+            86,
+            903
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            36,
+            86,
+            903
+          ]
+        }
+      ],
+      "distance": 13.5,
+      "name": "Track Station"
+    },
+    {
+      "type": "create:station",
+      "id": "9a5b49a3-5866-43c8-89ac-9a4ab5d506fc",
+      "position": [
+        91,
+        41,
+        453
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            188,
+            86,
+            913
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            182,
+            86,
+            913
+          ]
+        }
+      ],
+      "distance": 2.5,
+      "name": "Track Station"
+    },
+    {
+      "type": "create:station",
+      "id": "4a90851a-cc9a-47cb-99b6-508d83c169ba",
+      "position": [
+        76,
+        54,
+        363
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            138,
+            108,
+            733
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            174,
+            100,
+            733
+          ]
+        }
+      ],
+      "distance": 6.524321620987315,
+      "name": "Track Station"
+    },
+    {
+      "type": "create:observer",
+      "id": "1e5084fc-8c59-47f6-9b5f-03e82177b2a4",
+      "position": [
+        86,
+        47,
+        362
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            174,
+            100,
+            733
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            176,
+            100,
+            733
+          ]
+        }
+      ],
+      "distance": 0.5,
+      "name": ""
+    },
+    {
+      "type": "create:observer",
+      "id": "49c546b1-3e57-4395-8d2f-f19ce7e49eda",
+      "position": [
+        147,
+        51,
+        333
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            289,
+            102,
+            672
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            274,
+            102,
+            657
+          ]
+        }
+      ],
+      "distance": 2.0,
+      "name": ""
+    },
+    {
+      "type": "create:observer",
+      "id": "880a4371-9bfa-4586-a775-9e4fdf654144",
+      "position": [
+        196,
+        51,
+        364
+      ],
+      "dimension": "multiworld:world2",
+      "edge": [
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            407,
+            108,
+            760
+          ]
+        },
+        {
+          "dimension": "multiworld:world2",
+          "position": [
+            380,
+            102,
+            733
+          ]
+        }
+      ],
+      "distance": 15.955406781889973,
+      "name": ""
+    },
+    {
+      "type": "create:station",
+      "id": "65b3e5a2-0ed3-4b9d-a6c0-7846087ec594",
+      "position": [
+        -32,
+        76,
+        376
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -57,
+            156,
+            768
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -57,
+            156,
+            746
+          ]
+        }
+      ],
+      "distance": 7.5,
+      "name": "Iron City ->"
+    },
+    {
+      "type": "create:station",
+      "id": "ef4b01fe-33d3-4198-9b9b-b87a9d331c28",
+      "position": [
+        16,
+        81,
+        -600
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -12,
+            168,
+            -1209
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            34,
+            168,
+            -1190
+          ]
+        }
+      ],
+      "distance": 22.0,
+      "name": "Emerald Acres"
+    },
+    {
+      "type": "create:station",
+      "id": "560cf5a9-9192-4029-96c4-dbeea645de24",
+      "position": [
+        -698,
+        99,
+        -675
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1348,
+            204,
+            -1347
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1408,
+            204,
+            -1355
+          ]
+        }
+      ],
+      "distance": 23.0,
+      "name": "Copper Canyon ->"
+    },
+    {
+      "type": "create:station",
+      "id": "eb9efa6d-1b96-4108-93d4-5037ac3ae47e",
+      "position": [
+        -63,
+        82,
+        -608
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -98,
+            168,
+            -1209
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -128,
+            168,
+            -1209
+          ]
+        }
+      ],
+      "distance": 13.5,
+      "name": "Emerald Acres ->"
+    },
+    {
+      "type": "create:station",
+      "id": "494018be-f3b5-4e1e-9c53-a27682dc4a37",
+      "position": [
+        -607,
+        77,
+        373
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1219,
+            158,
+            736
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1219,
+            158,
+            768
+          ]
+        }
+      ],
+      "distance": 5.5,
+      "name": "Steel Slums ->"
+    },
+    {
+      "type": "create:station",
+      "id": "877d4b46-076e-46b9-a828-d33a9d7c8afe",
+      "position": [
+        -24,
+        77,
+        432
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -57,
+            156,
+            864
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -57,
+            156,
+            872
+          ]
+        }
+      ],
+      "distance": 0.5,
+      "name": "Iron City"
+    },
+    {
+      "type": "create:station",
+      "id": "f51cbd80-9ca1-431e-a107-0708ca290838",
+      "position": [
+        -615,
+        76,
+        316
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1219,
+            158,
+            640
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1219,
+            158,
+            608
+          ]
+        }
+      ],
+      "distance": 2.5,
+      "name": "Steel Slums"
+    },
+    {
+      "type": "create:station",
+      "id": "1062be66-a42e-4647-9d60-3057ea60b285",
+      "position": [
+        -623,
+        99,
+        -679
+      ],
+      "dimension": "minecraft:overworld",
+      "edge": [
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1248,
+            204,
+            -1347
+          ]
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "position": [
+            -1216,
+            204,
+            -1347
+          ]
+        }
+      ],
+      "distance": 1.5,
+      "name": "Copper Canyon"
+    }
+  ]
+}

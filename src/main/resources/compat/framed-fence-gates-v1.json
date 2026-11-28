@@ -1,0 +1,467 @@
+{
+  "bundleId": "framed-fence-gates-v1",
+  "blocks": [
+    {
+      "region": "region/r.-2.-2.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 783,
+      "position": [
+        -769,
+        102,
+        -635
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "true"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "nifty:cor_metal_green"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 213,
+      "position": [
+        350,
+        131,
+        106
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "south",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 213,
+      "position": [
+        346,
+        131,
+        110
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "east",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 214,
+      "position": [
+        352,
+        131,
+        105
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "south",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 214,
+      "position": [
+        354,
+        131,
+        105
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "south",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 214,
+      "position": [
+        356,
+        131,
+        105
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "south",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 214,
+      "position": [
+        358,
+        131,
+        106
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "south",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 214,
+      "position": [
+        362,
+        131,
+        110
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "west",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 245,
+      "position": [
+        345,
+        131,
+        112
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "east",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 245,
+      "position": [
+        345,
+        131,
+        114
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "east",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 245,
+      "position": [
+        345,
+        131,
+        116
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "east",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 245,
+      "position": [
+        346,
+        131,
+        118
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "east",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 245,
+      "position": [
+        350,
+        131,
+        122
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        363,
+        131,
+        112
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "west",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        363,
+        131,
+        114
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "west",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        363,
+        131,
+        116
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "west",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        362,
+        131,
+        118
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "west",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        358,
+        131,
+        122
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        352,
+        131,
+        123
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        354,
+        131,
+        123
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    },
+    {
+      "region": "region/r.0.0.mca",
+      "dimension": "minecraft:overworld",
+      "slot": 246,
+      "position": [
+        356,
+        131,
+        123
+      ],
+      "source": {
+        "Properties": {
+          "in_wall": "false",
+          "powered": "false",
+          "facing": "north",
+          "open": "false"
+        },
+        "Name": "framedblocks:framed_gate"
+      },
+      "expectedCamoState": {
+        "Name": "immersiveengineering:sheetmetal_colored_gray"
+      }
+    }
+  ]
+}

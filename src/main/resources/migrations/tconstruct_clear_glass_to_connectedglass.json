@@ -1,0 +1,318 @@
+{
+  "format_version": 1,
+  "id": "tconstruct_clear_glass_to_connectedglass",
+  "version": 1,
+  "required_mods": [
+    "connectedglass"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "connectedglass:clear_glass_blue",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:blue_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_green",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:green_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:magenta_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_red",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:red_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_light_blue_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:light_blue_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_pink_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:pink_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_white",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:white_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_green_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:green_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_orange",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:orange_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_gray",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:gray_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_light_gray_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:light_gray_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_cyan",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:cyan_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:clear_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_cyan_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:cyan_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_yellow",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:yellow_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_magenta_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:magenta_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_brown",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:brown_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_black_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:black_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_light_blue",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:light_blue_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_yellow_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:yellow_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_white_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:white_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_purple",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:purple_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_purple_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:purple_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_black",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:black_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_red_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:red_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_light_gray",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:light_gray_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_lime",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:lime_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_lime_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:lime_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_orange_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:orange_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:clear_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_pink",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:pink_clear_stained_glass"
+    },
+    {
+      "to": "connectedglass:clear_glass_brown_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:brown_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_blue_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:blue_clear_stained_glass_pane"
+    },
+    {
+      "to": "connectedglass:clear_glass_gray_pane",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Clear glass/pane with matching dye colour"
+      },
+      "from": "tconstruct:gray_clear_stained_glass_pane"
+    }
+  ]
+}

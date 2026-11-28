@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "id": "approved_simpleplanes_retirements",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "description": "All Simple Planes blocks retired; namespace item/entity retirement is implemented by standalone helpers.",
+  "rules": [
+    {
+      "from": "simpleplanes:cloud",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "simpleplanes:charging_station",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "simpleplanes:plane_workbench",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    }
+  ]
+}

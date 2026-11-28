@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "id": "city_earth_crystals",
+  "version": 1,
+  "required_mods": [
+    "ae2"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "tconstruct:earth_slime_crystal_block",
+      "to": "ae2:quartz_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:budding_earth_slime_crystal",
+      "to": "ae2:flawless_budding_quartz",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:earth_slime_crystal_cluster",
+      "to": "ae2:quartz_cluster",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    }
+  ]
+}

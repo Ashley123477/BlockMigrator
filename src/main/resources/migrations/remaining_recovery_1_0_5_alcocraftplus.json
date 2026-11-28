@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_alcocraftplus",
+  "version": 1,
+  "required_mods": [
+    "alcocraftplus"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "alcocraft:spruce_keg",
+      "to": "alcocraftplus:keg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor keg; block entity fields converted separately."
+      }
+    },
+    {
+      "from": "alcocraft:hop_plant_block",
+      "to": "alcocraftplus:hop_plant",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor hop plant."
+      }
+    },
+    {
+      "from": "alcocraft:hop_block",
+      "to": "alcocraftplus:hop",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor hop decoration."
+      }
+    },
+    {
+      "from": "alcocraft:spruce_mug_block_sun_pale_ale",
+      "to": "alcocraftplus:sun_pale_ale",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor placed drink."
+      }
+    },
+    {
+      "from": "alcocraft:spruce_mug_block_kvass",
+      "to": "alcocraftplus:kvass",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor placed drink."
+      }
+    },
+    {
+      "from": "alcocraft:spruce_mug_block_nether_porter",
+      "to": "alcocraftplus:nether_porter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Successor placed drink."
+      }
+    }
+  ]
+}

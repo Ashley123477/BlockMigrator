@@ -1,0 +1,45 @@
+{
+  "format_version": 1,
+  "id": "city_ender_crystals",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "rules": [
+    {
+      "from": "tconstruct:ender_slime_crystal_cluster",
+      "to": "minecraft:amethyst_cluster",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:small_ender_slime_crystal_bud",
+      "to": "minecraft:small_amethyst_bud",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:medium_ender_slime_crystal_bud",
+      "to": "minecraft:medium_amethyst_bud",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:large_ender_slime_crystal_bud",
+      "to": "minecraft:large_amethyst_bud",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    }
+  ]
+}

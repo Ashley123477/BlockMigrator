@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "id": "city_rich_planters",
+  "version": 1,
+  "required_mods": ["supplementaries", "farmersdelight"],
+  "strict": true,
+  "description": "Rich planter merged into the regular planter, whose Farmer's Delight integration supplies rich soil functionality. Preserve extended state.",
+  "rules": [{
+    "from": "supplementaries:planter_rich",
+    "to": "supplementaries:planter",
+    "action": "migrate",
+    "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+    "properties": {"auto_preserve": true}
+  }]
+}

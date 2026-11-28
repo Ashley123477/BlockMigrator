@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "id": "city_framed_fence_gate",
+  "version": 1,
+  "required_mods": ["framedblocks"],
+  "strict": true,
+  "description": "The legacy framed_gate ID was a fence gate. Only legacy in_wall states are renamed; modern hinged framed_gate states are retained.",
+  "rules": [
+    {
+      "from": "framedblocks:framed_gate", "to": "framedblocks:framed_fence_gate",
+      "action": "migrate", "migration_class": "SAFE_AUTO", "when": {"in_wall": "false"},
+      "properties": {"auto_preserve": true},
+      "metadata": {"allow_existing_source": true, "evidence": "FramedBlocks 5.11.5 framed_gate is FramedFenceGateBlock; 10.6.3 framed_fence_gate is its successor. Modern framed_gate has hinge and no in_wall."}
+    },
+    {
+      "from": "framedblocks:framed_gate", "to": "framedblocks:framed_fence_gate",
+      "action": "migrate", "migration_class": "SAFE_AUTO", "when": {"in_wall": "true"},
+      "properties": {"auto_preserve": true},
+      "metadata": {"allow_existing_source": true, "evidence": "Legacy fence gate in a wall; same facing/open/powered/in_wall contract in the successor."}
+    }
+  ]
+}

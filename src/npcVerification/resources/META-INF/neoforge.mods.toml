@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Private validation fixture"
+[[mods]]
+modId="npcverification"
+version="1.0"
+displayName="NPC migration runtime verification"
+[[mixins]]
+config="npcverification.mixins.json"
+[[dependencies.npcverification]]
+modId="customnpcs"
+type="required"
+versionRange="[1,)"
+ordering="AFTER"
+side="BOTH"

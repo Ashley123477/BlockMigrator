@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_create",
+  "version": 1,
+  "required_mods": [
+    "create"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "dustrial_decor:industrial_iron_block",
+      "to": "create:industrial_iron_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Closest installed material and shape; pillar axis and stair shape preserved. Chain loses gold colour."
+      }
+    },
+    {
+      "from": "dustrial_decor:cardboard_box",
+      "to": "create:cardboard_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Closest installed material and shape; pillar axis and stair shape preserved. Chain loses gold colour."
+      }
+    }
+  ]
+}

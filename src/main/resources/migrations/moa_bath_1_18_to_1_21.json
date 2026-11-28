@@ -1,0 +1,1398 @@
+{
+  "format_version": 1,
+  "id": "moa_bath_1_18_to_1_21",
+  "version": 1,
+  "required_mods": [
+    "moa_bath"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "moa_bath:banera_abedul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:babedul"
+    },
+    {
+      "to": "moa_bath:banera_abedul_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:babedulsc"
+    },
+    {
+      "to": "moa_bath:banera_abeto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:babeto"
+    },
+    {
+      "to": "moa_bath:banera_abeto_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:babetosc"
+    },
+    {
+      "to": "moa_bath:banera_acacia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bacacia"
+    },
+    {
+      "to": "moa_bath:banera_acacia_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bacaciasc"
+    },
+    {
+      "to": "moa_bath:banera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:banera"
+    },
+    {
+      "to": "moa_bath:barra_bano_horizontal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:barradebanohorizontal"
+    },
+    {
+      "to": "moa_bath:barra_bano_vertical",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:barradebanovertical"
+    },
+    {
+      "to": "moa_bath:bata_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataamarilla"
+    },
+    {
+      "to": "moa_bath:bata_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataazul"
+    },
+    {
+      "to": "moa_bath:bata_azul_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataazulclara"
+    },
+    {
+      "to": "moa_bath:bata_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batablanca"
+    },
+    {
+      "to": "moa_bath:bata_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batacafe"
+    },
+    {
+      "to": "moa_bath:bata_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batacian"
+    },
+    {
+      "to": "moa_bath:bata_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batagris"
+    },
+    {
+      "to": "moa_bath:bata_gris_clara",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batagrisclara"
+    },
+    {
+      "to": "moa_bath:bata_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batamagenta"
+    },
+    {
+      "to": "moa_bath:bata_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batamorada"
+    },
+    {
+      "to": "moa_bath:bata_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batanaranja"
+    },
+    {
+      "to": "moa_bath:bata_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batanegra"
+    },
+    {
+      "to": "moa_bath:bata_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataroja"
+    },
+    {
+      "to": "moa_bath:bata_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:batarosa"
+    },
+    {
+      "to": "moa_bath:bata_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataverde"
+    },
+    {
+      "to": "moa_bath:bata_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:bataverdelima"
+    },
+    {
+      "to": "moa_bath:banera_tallo_carmesi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bcarmesi"
+    },
+    {
+      "to": "moa_bath:banera_tallo_carmesi_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bcarmesisc"
+    },
+    {
+      "to": "moa_bath:banera_tallo_distorsionado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bdistorsionado"
+    },
+    {
+      "to": "moa_bath:banera_tallo_distorsionado_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bdistorsionadosc"
+    },
+    {
+      "to": "moa_bath:banera_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bjungla"
+    },
+    {
+      "to": "moa_bath:banera_jungla_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bjunglasc"
+    },
+    {
+      "to": "moa_bath:banera_mangle",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bmanglar"
+    },
+    {
+      "to": "moa_bath:banera_mangle_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:bmanglarsc"
+    },
+    {
+      "to": "moa_bath:banera_roble",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:broble"
+    },
+    {
+      "to": "moa_bath:banera_roble_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:brobleosc"
+    },
+    {
+      "to": "moa_bath:banera_roble_osc_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:brobleoscsc"
+    },
+    {
+      "to": "moa_bath:banera_roble_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:broblesc"
+    },
+    {
+      "to": "moa_bath:cubeta_agua",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:cubetadeagua"
+    },
+    {
+      "to": "moa_bath:c_toallas_amarillas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tamarillas"
+    },
+    {
+      "to": "moa_bath:c_toallas_azules",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tazules"
+    },
+    {
+      "to": "moa_bath:c_toallas_azul_claras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tazulesclaras"
+    },
+    {
+      "to": "moa_bath:c_toallas_blancas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tblancas"
+    },
+    {
+      "to": "moa_bath:c_toallas_cafes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tcafes"
+    },
+    {
+      "to": "moa_bath:c_toallas_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tcian"
+    },
+    {
+      "to": "moa_bath:c_toallas_grises",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tgrises"
+    },
+    {
+      "to": "moa_bath:c_toallas_grises_claras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tgrisesclaras"
+    },
+    {
+      "to": "moa_bath:c_toallas_magentas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tmagentas"
+    },
+    {
+      "to": "moa_bath:c_toallas_moradas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tmoradas"
+    },
+    {
+      "to": "moa_bath:c_toallas_natanjas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tnaranjas"
+    },
+    {
+      "to": "moa_bath:c_toallas_negras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tnegras"
+    },
+    {
+      "to": "moa_bath:c_toallas_rojas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_trojas"
+    },
+    {
+      "to": "moa_bath:c_toallas_rosas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_trosas"
+    },
+    {
+      "to": "moa_bath:c_toallas_verdes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tverdes"
+    },
+    {
+      "to": "moa_bath:c_toallas_verdes_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:c_tverdeslima"
+    },
+    {
+      "to": "moa_bath:destapa_canos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:destapador"
+    },
+    {
+      "to": "moa_bath:escoba",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esco"
+    },
+    {
+      "to": "moa_bath:esponja_bano",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esponjadebano"
+    },
+    {
+      "to": "moa_bath:espejo_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_b"
+    },
+    {
+      "to": "moa_bath:espejo_b_cent",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_bcent"
+    },
+    {
+      "to": "moa_bath:espejo_b_der",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_bder"
+    },
+    {
+      "to": "moa_bath:espejo_b_izq",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_bizq"
+    },
+    {
+      "to": "moa_bath:espejo_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_c"
+    },
+    {
+      "to": "moa_bath:espejo_c_cent",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_ccent"
+    },
+    {
+      "to": "moa_bath:espejo_c_der",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_cder"
+    },
+    {
+      "to": "moa_bath:espejo_c_izq",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_cizq"
+    },
+    {
+      "to": "moa_bath:espejo_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_d"
+    },
+    {
+      "to": "moa_bath:espejo_d_cent",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_dcent"
+    },
+    {
+      "to": "moa_bath:espejo_d_der",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_dder"
+    },
+    {
+      "to": "moa_bath:espejo_d_izq",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_dizq"
+    },
+    {
+      "to": "moa_bath:espejo_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_n"
+    },
+    {
+      "to": "moa_bath:espejo_n_cent",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_ncent"
+    },
+    {
+      "to": "moa_bath:espejo_n_der",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:esp_nder"
+    },
+    {
+      "to": "moa_bath:esp_n_izq",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:esp_nizq"
+    },
+    {
+      "to": "moa_bath:inodoro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:inodoro"
+    },
+    {
+      "to": "moa_bath:jabon",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:jabon"
+    },
+    {
+      "to": "moa_bath:jabonera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:jabonera"
+    },
+    {
+      "to": "moa_bath:jaboneta_pared",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_bath:jaboneradepared"
+    },
+    {
+      "to": "moa_bath:lavabo_abedul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:labedul"
+    },
+    {
+      "to": "moa_bath:lavabo_abedul_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:labedulsc"
+    },
+    {
+      "to": "moa_bath:lavabo_abeto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:labeto"
+    },
+    {
+      "to": "moa_bath:lavabo_abeto_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:labetosc"
+    },
+    {
+      "to": "moa_bath:lavabo_acacia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lacacia"
+    },
+    {
+      "to": "moa_bath:lavabo_acacia_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lacaciasc"
+    },
+    {
+      "to": "moa_bath:lavabo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:lavabo"
+    },
+    {
+      "to": "moa_bath:lavabo_pedestal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:lavaboconpedestal"
+    },
+    {
+      "to": "moa_bath:lavadora",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:lavadora"
+    },
+    {
+      "to": "moa_bath:lavadora_abierta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:lavadoraabierta"
+    },
+    {
+      "to": "moa_bath:lb_bano_discapacitados",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:lb_bdiscapacitados"
+    },
+    {
+      "to": "moa_bath:lb_bano_hombres",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:lb_bhombres"
+    },
+    {
+      "to": "moa_bath:lb_bano_mujeres",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:lb_bmujeres"
+    },
+    {
+      "to": "moa_bath:lavabo_tallo_carmesi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lcarmesi"
+    },
+    {
+      "to": "moa_bath:lavabo_tallo_carmesi_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lcarmesisc"
+    },
+    {
+      "to": "moa_bath:lavabo_tallo_distorsionado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:ldistorsionado"
+    },
+    {
+      "to": "moa_bath:lavabo_tallo_distorsionado_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:ldistorsionadosc"
+    },
+    {
+      "to": "moa_bath:letrero_piso_mojado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:letreropisomojado"
+    },
+    {
+      "to": "moa_bath:lavabo_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:ljungla"
+    },
+    {
+      "to": "moa_bath:lavabo_jungla_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:ljunglasc"
+    },
+    {
+      "to": "moa_bath:llave_banera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:llavesdebanera"
+    },
+    {
+      "to": "moa_bath:llaves_regadera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:llavesderegadera"
+    },
+    {
+      "to": "moa_bath:lavabo_mangle",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lmangle"
+    },
+    {
+      "to": "moa_bath:lavabo_mangle_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lmanglesc"
+    },
+    {
+      "to": "moa_bath:lavabo_roble",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lroble"
+    },
+    {
+      "to": "moa_bath:lavabo_roble_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lrobleosc"
+    },
+    {
+      "to": "moa_bath:lavabo_roble_osc_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lrobleoscsc"
+    },
+    {
+      "to": "moa_bath:lavabo_roble_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:lroblesc"
+    },
+    {
+      "to": "moa_bath:l_bano_discapacitados",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:l_bdiscapacitados"
+    },
+    {
+      "to": "moa_bath:l_bano_hombres",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:l_bhombres"
+    },
+    {
+      "to": "moa_bath:l_bano_mujeres",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:l_bmujeres"
+    },
+    {
+      "to": "moa_bath:mingitorio",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:mingitorio"
+    },
+    {
+      "to": "moa_bath:papel_higienico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:papelhigienico"
+    },
+    {
+      "to": "moa_bath:plancha",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:planch"
+    },
+    {
+      "to": "moa_bath:porta_papel_higienico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:portapapelhigienico"
+    },
+    {
+      "to": "moa_bath:regadera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:regadera"
+    },
+    {
+      "to": "moa_bath:rollos_papel_higienico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:rollospapelhigienico"
+    },
+    {
+      "to": "moa_bath:secador_manos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:secadormanos"
+    },
+    {
+      "to": "moa_bath:soporte_jabon",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:soporteparajabon"
+    },
+    {
+      "to": "moa_bath:tabla_planchar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:tabladeplanchar"
+    },
+    {
+      "to": "moa_bath:tendedero_mujer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:tendederoconropafemenina"
+    },
+    {
+      "to": "moa_bath:tendedero_hombre",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:tendederoconropamasculina"
+    },
+    {
+      "to": "moa_bath:tendedero_sabanas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:tendederoconsabanas"
+    },
+    {
+      "to": "moa_bath:toalla_amarilla_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallaamarillacolg"
+    },
+    {
+      "to": "moa_bath:toalla_azul_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallaazulcolg"
+    },
+    {
+      "to": "moa_bath:toalla_blanca_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallablancacolg"
+    },
+    {
+      "to": "moa_bath:toalla_cafe_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallacafecolg"
+    },
+    {
+      "to": "moa_bath:toalla_cian_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallaciancolg"
+    },
+    {
+      "to": "moa_bath:toalla_gris_clara_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallagrisclaracolg"
+    },
+    {
+      "to": "moa_bath:toalla_gris_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallagriscolg"
+    },
+    {
+      "to": "moa_bath:toalla_magenta_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallamagentacolg"
+    },
+    {
+      "to": "moa_bath:toalla_morada_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallamoradacolg"
+    },
+    {
+      "to": "moa_bath:toalla_naranja_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallanaranjacolg"
+    },
+    {
+      "to": "moa_bath:toalla_negra_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallanegracolg"
+    },
+    {
+      "to": "moa_bath:toalla_roja_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallarojacolg"
+    },
+    {
+      "to": "moa_bath:toalla_rosa_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallarosacolg"
+    },
+    {
+      "to": "moa_bath:toallas_amarillas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasamarillas"
+    },
+    {
+      "to": "moa_bath:toallas_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_bath:toallasazules"
+    },
+    {
+      "to": "moa_bath:toallas_blancas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasblancas"
+    },
+    {
+      "to": "moa_bath:toallas_cafes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallascafes"
+    },
+    {
+      "to": "moa_bath:toallas_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallascian"
+    },
+    {
+      "to": "moa_bath:toallas_grises",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasgrises"
+    },
+    {
+      "to": "moa_bath:toallas_grises_claras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasgrisesclaras"
+    },
+    {
+      "to": "moa_bath:toallas_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_bath:toallasmagentas"
+    },
+    {
+      "to": "moa_bath:toallas_moradas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasmoradas"
+    },
+    {
+      "to": "moa_bath:toallas_naranjas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasnaranjas"
+    },
+    {
+      "to": "moa_bath:toallas_negras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasnegras"
+    },
+    {
+      "to": "moa_bath:toallas_rojas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasrojas"
+    },
+    {
+      "to": "moa_bath:toallas_rosas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasrosas"
+    },
+    {
+      "to": "moa_bath:toallas_verdes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasverdes"
+    },
+    {
+      "to": "moa_bath:toallas_verdes_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallasverdeslima"
+    },
+    {
+      "to": "moa_bath:toallas_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_bath:toallaszulesclaras"
+    },
+    {
+      "to": "moa_bath:toalla_verde_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallaverdecolg"
+    },
+    {
+      "to": "moa_bath:toalla_verde_lima_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_bath:toallaverdelimacolg"
+    },
+    {
+      "to": "moa_bath:toalla_azul_clara_colg",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_bath:toallazulclaracolg"
+    },
+    {
+      "to": "moa_bath:trapeador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:trap"
+    },
+    {
+      "to": "moa_bath:vaso_cepillos_dientes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_bath:vasocepillosdedientes"
+    }
+  ]
+}

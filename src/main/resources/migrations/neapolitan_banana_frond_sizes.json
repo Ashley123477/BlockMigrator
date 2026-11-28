@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "id": "neapolitan_banana_frond_sizes",
+  "version": 1,
+  "required_mods": [
+    "neapolitan"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "neapolitan:small_banana_frond",
+      "to": "neapolitan:banana_frond",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "size"
+        ],
+        "defaults": {
+          "size": "1"
+        }
+      }
+    },
+    {
+      "from": "neapolitan:large_banana_frond",
+      "to": "neapolitan:banana_frond",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "size"
+        ],
+        "defaults": {
+          "size": "3"
+        }
+      }
+    }
+  ]
+}

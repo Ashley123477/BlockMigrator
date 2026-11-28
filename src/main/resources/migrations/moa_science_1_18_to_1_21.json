@@ -1,0 +1,1362 @@
+{
+  "format_version": 1,
+  "id": "moa_science_1_18_to_1_21",
+  "version": 1,
+  "required_mods": [
+    "moa_science"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "moa_science:barril_flamable",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:barrilinflamable"
+    },
+    {
+      "to": "moa_science:barril_flamable_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:barrilinflamablederramado"
+    },
+    {
+      "to": "moa_science:barril_toxico",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:barriltoxico"
+    },
+    {
+      "to": "moa_science:barril_toxico_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:barriltoxicoderramado"
+    },
+    {
+      "to": "moa_science:bascula",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:bascula"
+    },
+    {
+      "to": "moa_science:biombo_m_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomamarillo"
+    },
+    {
+      "to": "moa_science:biombo_m_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomazul"
+    },
+    {
+      "to": "moa_science:biombo_m_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:biombomazulclaro"
+    },
+    {
+      "to": "moa_science:biombo_m_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomblanco"
+    },
+    {
+      "to": "moa_science:biombo_m_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomcafe"
+    },
+    {
+      "to": "moa_science:biombo_m_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomcian"
+    },
+    {
+      "to": "moa_science:biombo_m_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomgris"
+    },
+    {
+      "to": "moa_science:biombo_m_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:biombomgrisclaro"
+    },
+    {
+      "to": "moa_science:biombo_m_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombommagenta"
+    },
+    {
+      "to": "moa_science:biombo_m_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombommorado"
+    },
+    {
+      "to": "moa_science:biombo_m_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomnaranja"
+    },
+    {
+      "to": "moa_science:biombo_m_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomnegro"
+    },
+    {
+      "to": "moa_science:biombo_m_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomrojo"
+    },
+    {
+      "to": "moa_science:biombo_m_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomrosa"
+    },
+    {
+      "to": "moa_science:biombo_m_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:biombomverde"
+    },
+    {
+      "to": "moa_science:biombo_m_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:biombomverdelima"
+    },
+    {
+      "to": "moa_science:botiquin_pared",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:botiquindepared"
+    },
+    {
+      "to": "moa_science:brujula",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:brujula"
+    },
+    {
+      "to": "moa_science:calculadora",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:calculadora"
+    },
+    {
+      "to": "moa_science:cama_h_amarilla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahamarilla"
+    },
+    {
+      "to": "moa_science:cama_h_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahazul"
+    },
+    {
+      "to": "moa_science:cama_h_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:camahazulclara"
+    },
+    {
+      "to": "moa_science:cama_h_blanca",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahblanca"
+    },
+    {
+      "to": "moa_science:cama_h_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahcafe"
+    },
+    {
+      "to": "moa_science:cama_h_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahcian"
+    },
+    {
+      "to": "moa_science:cama_h_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahgris"
+    },
+    {
+      "to": "moa_science:cama_h_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:camahgrisclara"
+    },
+    {
+      "to": "moa_science:cama_h_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahmagenta"
+    },
+    {
+      "to": "moa_science:cama_h_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahmorada"
+    },
+    {
+      "to": "moa_science:cama_h_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahnaranja"
+    },
+    {
+      "to": "moa_science:cama_h_negra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahnegra"
+    },
+    {
+      "to": "moa_science:cama_h_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahroja"
+    },
+    {
+      "to": "moa_science:cama_h_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahrosa"
+    },
+    {
+      "to": "moa_science:cama_h_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:camahverde"
+    },
+    {
+      "to": "moa_science:cama_h_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:camahverdelima"
+    },
+    {
+      "to": "moa_science:documento",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:documento"
+    },
+    {
+      "to": "moa_science:documentos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:documentos"
+    },
+    {
+      "to": "moa_science:frasco_pildoras",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:frascodepildoras"
+    },
+    {
+      "to": "moa_science:frasco_pildoras_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:frascodepildorasabierto"
+    },
+    {
+      "to": "moa_science:globo_terraqueo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:globoterraqueo"
+    },
+    {
+      "to": "moa_science:jeringa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringa"
+    },
+    {
+      "to": "moa_science:jeringa_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringaamarilla"
+    },
+    {
+      "to": "moa_science:jeringa_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringaazul"
+    },
+    {
+      "to": "moa_science:jeringa_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringaazulclara"
+    },
+    {
+      "to": "moa_science:jeringa_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringablanca"
+    },
+    {
+      "to": "moa_science:jeringa_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringacafe"
+    },
+    {
+      "to": "moa_science:jeringa_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringacian"
+    },
+    {
+      "to": "moa_science:jeringa_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringagris"
+    },
+    {
+      "to": "moa_science:jeringa_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringagrisclara"
+    },
+    {
+      "to": "moa_science:jeringa_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringamagenta"
+    },
+    {
+      "to": "moa_science:jeringa_morada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringamorada"
+    },
+    {
+      "to": "moa_science:jeringa_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringanaranja"
+    },
+    {
+      "to": "moa_science:jeringa_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringanegra"
+    },
+    {
+      "to": "moa_science:jeringa_roja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringaroja"
+    },
+    {
+      "to": "moa_science:jeringa_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringarosa"
+    },
+    {
+      "to": "moa_science:jeringa_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:jeringaverde"
+    },
+    {
+      "to": "moa_science:jeringa_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:jeringaverdelima"
+    },
+    {
+      "to": "moa_science:lector_signos_vitales",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:lectordesignosvitales"
+    },
+    {
+      "to": "moa_science:libro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:libro"
+    },
+    {
+      "to": "moa_science:libro_abierto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:libroabierto"
+    },
+    {
+      "to": "moa_science:libros",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:libros"
+    },
+    {
+      "to": "moa_science:libros_apilados",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:librosapilados"
+    },
+    {
+      "to": "moa_science:libro_tintero",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:libroytintero"
+    },
+    {
+      "to": "moa_science:lupa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:lupa"
+    },
+    {
+      "to": "moa_science:mapa_tesoro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:mapadeltesoro"
+    },
+    {
+      "to": "moa_science:matraz_bola",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazb"
+    },
+    {
+      "to": "moa_science:matraz_bola_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbamarillo"
+    },
+    {
+      "to": "moa_science:matraz_bola_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbazul"
+    },
+    {
+      "to": "moa_science:matraz_bola_azul_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbazulclaro"
+    },
+    {
+      "to": "moa_science:matraz_bola_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbblanco"
+    },
+    {
+      "to": "moa_science:matraz_bola_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbcafe"
+    },
+    {
+      "to": "moa_science:matraz_bola_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbcian"
+    },
+    {
+      "to": "moa_science:matraz_bola_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbgris"
+    },
+    {
+      "to": "moa_science:matraz_bola_gris_claro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbgrisclaro"
+    },
+    {
+      "to": "moa_science:matraz_bola_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbmagenta"
+    },
+    {
+      "to": "moa_science:matraz_bola_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbmorado"
+    },
+    {
+      "to": "moa_science:matraz_bola_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbnaranja"
+    },
+    {
+      "to": "moa_science:matraz_bola_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbnegro"
+    },
+    {
+      "to": "moa_science:matraz_bola_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbrojo"
+    },
+    {
+      "to": "moa_science:matraz_bola_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbrosa"
+    },
+    {
+      "to": "moa_science:matraz_bola_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbverde"
+    },
+    {
+      "to": "moa_science:matraz_bola_verde_lima",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_science:matrazbverdelima"
+    },
+    {
+      "to": "moa_science:microscopio",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:microscopio"
+    },
+    {
+      "to": "moa_science:pergamino",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pergamino"
+    },
+    {
+      "to": "moa_science:pergamino_enrollado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pergaminoenrollado"
+    },
+    {
+      "to": "moa_science:pergaminos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pergaminos"
+    },
+    {
+      "to": "moa_science:pizarra",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pizarra"
+    },
+    {
+      "to": "moa_science:pizarra_abc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:pizarraabecedario"
+    },
+    {
+      "to": "moa_science:pizarra_adn",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pizarraadn"
+    },
+    {
+      "to": "moa_science:pizarra_matematicas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pizarramatematicas"
+    },
+    {
+      "to": "moa_science:pizarra_volumenes",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:pizarravolumenes"
+    },
+    {
+      "to": "moa_science:portapapeles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:portapapeles"
+    },
+    {
+      "to": "moa_science:p_suero_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroamarillo"
+    },
+    {
+      "to": "moa_science:p_suero_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroazul"
+    },
+    {
+      "to": "moa_science:p_suero_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroazulclaro"
+    },
+    {
+      "to": "moa_science:p_suero_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroblanco"
+    },
+    {
+      "to": "moa_science:p_suero_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerocafe"
+    },
+    {
+      "to": "moa_science:p_suero_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerocian"
+    },
+    {
+      "to": "moa_science:p_suero_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerogris"
+    },
+    {
+      "to": "moa_science:p_suero_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerogrisclaro"
+    },
+    {
+      "to": "moa_science:p_suero_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueromagenta"
+    },
+    {
+      "to": "moa_science:p_suero_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueromorado"
+    },
+    {
+      "to": "moa_science:p_suero_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueronaranja"
+    },
+    {
+      "to": "moa_science:p_suero_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueronegro"
+    },
+    {
+      "to": "moa_science:p_suero_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerorojo"
+    },
+    {
+      "to": "moa_science:p_suero_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:suerorosa"
+    },
+    {
+      "to": "moa_science:p_suero_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroverde"
+    },
+    {
+      "to": "moa_science:p_suero_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:sueroverdelima"
+    },
+    {
+      "to": "moa_science:telescopio",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:telescopio"
+    },
+    {
+      "to": "moa_science:tintero",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:tintero"
+    },
+    {
+      "to": "moa_science:tubo_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayo"
+    },
+    {
+      "to": "moa_science:tubo_e_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoamarillo"
+    },
+    {
+      "to": "moa_science:tubo_e_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoazul"
+    },
+    {
+      "to": "moa_science:tubo_e_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoazulclaro"
+    },
+    {
+      "to": "moa_science:tubo_e_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoblanco"
+    },
+    {
+      "to": "moa_science:tubo_e_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayocafe"
+    },
+    {
+      "to": "moa_science:tubo_e_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayocian"
+    },
+    {
+      "to": "moa_science:tubo_e_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayogris"
+    },
+    {
+      "to": "moa_science:tubo_e_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayogrisclaro"
+    },
+    {
+      "to": "moa_science:tubo_e_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayomagenta"
+    },
+    {
+      "to": "moa_science:tubo_e_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayomorado"
+    },
+    {
+      "to": "moa_science:tubo_e_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayonaranja"
+    },
+    {
+      "to": "moa_science:tubo_e_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayonegro"
+    },
+    {
+      "to": "moa_science:tubo_e_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayorojo"
+    },
+    {
+      "to": "moa_science:tubo_e_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayorosa"
+    },
+    {
+      "to": "moa_science:tubo_e_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoverde"
+    },
+    {
+      "to": "moa_science:tubo_e_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_science:tuboensayoverdelima"
+    },
+    {
+      "to": "moa_science:tubos_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayo"
+    },
+    {
+      "to": "moa_science:tubos_e_amarillo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoamarillo"
+    },
+    {
+      "to": "moa_science:tubos_e_azul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoazul"
+    },
+    {
+      "to": "moa_science:tubos_e_azul_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoazulclaro"
+    },
+    {
+      "to": "moa_science:tubos_e_blanco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoblanco"
+    },
+    {
+      "to": "moa_science:tubos_e_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayocafe"
+    },
+    {
+      "to": "moa_science:tubos_e_cian",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayocian"
+    },
+    {
+      "to": "moa_science:tubos_e_gris",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayogris"
+    },
+    {
+      "to": "moa_science:tubos_e_gris_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayogrisclaro"
+    },
+    {
+      "to": "moa_science:tubos_e_magenta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayomagenta"
+    },
+    {
+      "to": "moa_science:tubos_e_morado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayomorado"
+    },
+    {
+      "to": "moa_science:tubos_e_naranja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayonaranja"
+    },
+    {
+      "to": "moa_science:tubos_e_negro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayonegro"
+    },
+    {
+      "to": "moa_science:tubos_e_rojo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayorojo"
+    },
+    {
+      "to": "moa_science:tubos_e_rosa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayorosa"
+    },
+    {
+      "to": "moa_science:tubos_e_verde",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoverde"
+    },
+    {
+      "to": "moa_science:tubos_e_verde_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_science:tubosensayoverdelima"
+    },
+    {
+      "to": "moa_science:veneno",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_science:veneno"
+    }
+  ]
+}

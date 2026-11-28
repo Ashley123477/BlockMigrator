@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "id": "city_strawberry_legacy_properties",
+  "version": 1,
+  "required_mods": [
+    "neapolitan"
+  ],
+  "strict": true,
+  "description": "Preserve white versus ordinary strawberry phenotype; native age remains unchanged.",
+  "rules": [
+    {
+      "to": "neapolitan:strawberry_bush",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "type": "none"
+      },
+      "properties": {
+        "remove": [
+          "type"
+        ],
+        "defaults": {
+          "white": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "neapolitan:strawberry_bush"
+    },
+    {
+      "to": "neapolitan:strawberry_bush",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "type": "red"
+      },
+      "properties": {
+        "remove": [
+          "type"
+        ],
+        "defaults": {
+          "white": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "neapolitan:strawberry_bush"
+    },
+    {
+      "to": "neapolitan:strawberry_bush",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "type": "white"
+      },
+      "properties": {
+        "remove": [
+          "type"
+        ],
+        "defaults": {
+          "white": "true"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "neapolitan:strawberry_bush"
+    }
+  ]
+}

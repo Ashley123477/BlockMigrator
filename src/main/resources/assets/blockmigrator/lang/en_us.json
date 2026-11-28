@@ -1,0 +1,11 @@
+{
+  "blockmigrator.configuration.title": "BlockMigrator Configs",
+  "blockmigrator.configuration.section.blockmigrator.common.toml": "BlockMigrator Configs",
+  "blockmigrator.configuration.section.blockmigrator.common.toml.title": "BlockMigrator Configs",
+  "blockmigrator.configuration.items": "Item List",
+  "blockmigrator.configuration.enabled": "Enable block migration",
+  "blockmigrator.configuration.verboseChunkLogging": "Verbose chunk logging",
+  "blockmigrator.configuration.maxChunkSamples": "Max chunk samples per encountered id",
+  "blockmigrator.configuration.reportPath": "Migration report path",
+  "blockmigrator.configuration.writeReportOnStop": "Write report on server stop"
+}

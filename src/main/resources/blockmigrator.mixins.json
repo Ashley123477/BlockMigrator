@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.ashley.blockmigrator.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkSerializerMixin",
+    "PlayerDataStorageMixin",
+    "EntityStorageMixin",
+    "DimensionDataStorageMixin",
+    "CreateContraptionMixin",
+    "StructureTemplateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

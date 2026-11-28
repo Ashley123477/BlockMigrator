@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "id": "city_ender_slime_to_purple_dye",
+  "version": 1,
+  "required_mods": [
+    "create_dragons_plus"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "tconstruct:ender_slime_fluid",
+      "to": "create_dragons_plus:purple_dye",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    }
+  ]
+}

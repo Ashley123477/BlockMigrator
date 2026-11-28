@@ -1,0 +1,100 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "bottom": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_bottom"
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_bottom_rail",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "north": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_bottom_rail",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "east": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_bottom_rail",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "bottom": "true",
+        "south": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_bottom_rail",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "bottom": "false"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_top"
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "west": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_top_rail",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "north": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_top_rail",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "east": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_top_rail",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "bottom": "false",
+        "south": "true"
+      },
+      "apply": {
+        "model": "crimeadditions:block/legacy_copper_catwalk_top_rail",
+        "y": 270
+      }
+    }
+  ]
+}

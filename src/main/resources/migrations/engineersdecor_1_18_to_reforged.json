@@ -1,0 +1,1012 @@
+{
+  "format_version": 1,
+  "id": "engineersdecor_1_18_to_reforged",
+  "version": 1,
+  "required_mods": [
+    "immersive_engineer_decor_controls_tool_reforged"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_recessed",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_recessed"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_sastor_corner_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_sastor_corner_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_stained_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_stained_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_stained_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_stained_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_stained_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_stained_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_vertical_slab_structured",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_vertical_slab_structured"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_vertically_slit",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_vertically_slit"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:clinker_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:clinker_brick_wall"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_chimney",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_chimney"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_chimneytrunk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_chimneytrunk"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_metallized",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_metallized"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_skylight",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_skylight"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_slabslice",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_slabslice"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dark_shingle_roof_wireconduit",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dark_shingle_roof_wireconduit"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dense_grit_dirt_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dense_grit_dirt_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:dense_grit_sand_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:dense_grit_sand_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:factory_dropper",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:factory_dropper"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:factory_hopper",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:factory_hopper"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:factory_placer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:factory_placer"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:fluid_barrel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:fluid_barrel"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:halfslab_clinker_brick",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:halfslab_clinker_brick"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:halfslab_rebar_concrete",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:halfslab_rebar_concrete"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:iron_bulb_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:iron_bulb_light"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:iron_ceiling_edge_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:iron_ceiling_edge_light"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:iron_floor_edge_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:iron_floor_edge_light"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:iron_hatch",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:iron_hatch",
+      "properties": {
+        "defaults": {
+          "powered": "false"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:iron_inset_light",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:iron_inset_light"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:labeled_crate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:labeled_crate"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:metal_crafting_table",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:metal_crafting_table"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:metal_rung_ladder",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:metal_rung_ladder"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:metal_rung_steps",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:metal_rung_steps"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:metal_sliding_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:metal_sliding_door"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:old_industrial_wood_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:old_industrial_wood_door",
+      "properties": {
+        "defaults": {
+          "powered": "false"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:old_industrial_wood_planks",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:old_industrial_wood_planks"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:old_industrial_wood_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:old_industrial_wood_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:old_industrial_wood_slabslice",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:old_industrial_wood_slabslice"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:old_industrial_wood_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:old_industrial_wood_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:panzerglass_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:panzerglass_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:panzerglass_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:panzerglass_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:passive_fluid_accumulator",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:passive_fluid_accumulator"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_tile",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_tile"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_tile_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_tile_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_tile_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_tile_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:rebar_concrete_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:rebar_concrete_wall"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_caution",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_caution"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_danger",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_danger"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_decor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_decor"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_defense",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_defense"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_exit",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_exit"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_firehazard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_firehazard"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_frost",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_frost"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_hotsurface",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_hotsurface"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_hotwire",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_hotwire"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_laser",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_laser"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_magichazard",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_magichazard"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_magneticfield",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_magneticfield"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:sign_radioactive",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:sign_radioactive"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:slag_brick_block",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:slag_brick_block"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:slag_brick_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:slag_brick_slab",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false",
+          "type": "bottom"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:slag_brick_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:slag_brick_stairs"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:slag_brick_wall",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:slag_brick_wall"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_block_breaker",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_block_breaker"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_electrical_furnace",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_electrical_furnace"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_fluid_funnel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_fluid_funnel"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_freezer",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_freezer"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_lab_furnace",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_lab_furnace"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_milking_machine",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_milking_machine"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_mineral_smelter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_mineral_smelter"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_solar_panel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_solar_panel"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_tree_cutter",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_tree_cutter"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:small_waste_incinerator",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:small_waste_incinerator"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_catwalk",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_catwalk",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_catwalk_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_catwalk_stairs",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_catwalk_ta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_catwalk_ta"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_double_t_support",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_double_t_support"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_floor_grating",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_floor_grating"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_framed_window",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_framed_window"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_mesh_fence",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_mesh_fence"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_mesh_fence_gate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_mesh_fence_gate"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_railing",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_railing",
+      "properties": {
+        "defaults": {
+          "waterlogged": "false"
+        }
+      }
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_table",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:steel_table"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:straight_pipe_valve",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:straight_pipe_valve"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:straight_pipe_valve_redstone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:straight_pipe_valve_redstone"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:straight_pipe_valve_redstone_analog",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:straight_pipe_valve_redstone_analog"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:thick_steel_pole",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:thick_steel_pole"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:thick_steel_pole_head",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:thick_steel_pole_head"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:thin_steel_pole",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:thin_steel_pole"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:thin_steel_pole_head",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:thin_steel_pole_head"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:treated_wood_pole",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:treated_wood_pole"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:treated_wood_pole_head",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:treated_wood_pole_head"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:treated_wood_pole_support",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:treated_wood_pole_support"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:treated_wood_stool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:treated_wood_stool"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:treated_wood_table",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Same resource path in reconstructed Engineers Decor jar"
+      },
+      "from": "engineersdecor:treated_wood_table"
+    }
+  ],
+  "legacy_ids": [
+    {
+      "id": "engineersdecor:test_block",
+      "migration_class": "MANUAL_REVIEW",
+      "metadata": {
+        "reason": "Unidentified developer-only test block; no supported replacement"
+      }
+    }
+  ]
+}

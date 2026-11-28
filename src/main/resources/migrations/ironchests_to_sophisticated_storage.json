@@ -1,0 +1,193 @@
+{
+  "format_version": 1,
+  "id": "ironchests_to_sophisticated_storage",
+  "version": 1,
+  "required_mods": [
+    "sophisticatedstorage"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "ironchest:iron_chest",
+      "to": "sophisticatedstorage:iron_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_iron_chest",
+      "to": "sophisticatedstorage:iron_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:gold_chest",
+      "to": "sophisticatedstorage:gold_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_gold_chest",
+      "to": "sophisticatedstorage:gold_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:diamond_chest",
+      "to": "sophisticatedstorage:diamond_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_diamond_chest",
+      "to": "sophisticatedstorage:diamond_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:copper_chest",
+      "to": "sophisticatedstorage:copper_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_copper_chest",
+      "to": "sophisticatedstorage:copper_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:crystal_chest",
+      "to": "sophisticatedstorage:diamond_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_crystal_chest",
+      "to": "sophisticatedstorage:diamond_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:obsidian_chest",
+      "to": "sophisticatedstorage:netherite_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_obsidian_chest",
+      "to": "sophisticatedstorage:netherite_chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:dirt_chest",
+      "to": "sophisticatedstorage:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    },
+    {
+      "from": "ironchest:trapped_dirt_chest",
+      "to": "sophisticatedstorage:chest",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "type": "single",
+          "ticking": "false"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "format_version": 1,
+  "id": "city_framed_legacy_properties",
+  "version": 1,
+  "required_mods": [
+    "framedblocks"
+  ],
+  "strict": true,
+  "description": "Preserve double/divided stair half, legacy vertical corner shapes and the old haning flower-pot property.",
+  "rules": [
+    {
+      "to": "framedblocks:framed_double_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "top": "true"
+      },
+      "properties": {
+        "remove": [
+          "top"
+        ],
+        "defaults": {
+          "half": "top"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_double_stairs"
+    },
+    {
+      "to": "framedblocks:framed_double_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "top": "false"
+      },
+      "properties": {
+        "remove": [
+          "top"
+        ],
+        "defaults": {
+          "half": "bottom"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_double_stairs"
+    },
+    {
+      "to": "framedblocks:framed_divided_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "top": "true"
+      },
+      "properties": {
+        "remove": [
+          "top"
+        ],
+        "defaults": {
+          "half": "top"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_divided_stairs"
+    },
+    {
+      "to": "framedblocks:framed_divided_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "top": "false"
+      },
+      "properties": {
+        "remove": [
+          "top"
+        ],
+        "defaults": {
+          "half": "bottom"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_divided_stairs"
+    },
+    {
+      "to": "framedblocks:framed_flower_pot",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "haning": "true"
+      },
+      "properties": {
+        "remove": [
+          "haning"
+        ],
+        "defaults": {
+          "hanging": "true"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_flower_pot"
+    },
+    {
+      "to": "framedblocks:framed_flower_pot",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "haning": "false"
+      },
+      "properties": {
+        "remove": [
+          "haning"
+        ],
+        "defaults": {
+          "hanging": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "framedblocks:framed_flower_pot"
+    },
+    {
+      "from": "framedblocks:framed_vertical_stairs",
+      "to": "framedblocks:framed_vertical_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "type": "top_corner"
+      },
+      "properties": {
+        "remove": [
+          "type"
+        ],
+        "defaults": {
+          "type": "top_both"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Legacy corner renders both perpendicular legs; modern BOTH retains both, while FWD/CCW are new single-leg variants."
+      }
+    },
+    {
+      "from": "framedblocks:framed_vertical_stairs",
+      "to": "framedblocks:framed_vertical_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "type": "bottom_corner"
+      },
+      "properties": {
+        "remove": [
+          "type"
+        ],
+        "defaults": {
+          "type": "bottom_both"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Legacy corner renders both perpendicular legs; modern BOTH retains both, while FWD/CCW are new single-leg variants."
+      }
+    }
+  ]
+}

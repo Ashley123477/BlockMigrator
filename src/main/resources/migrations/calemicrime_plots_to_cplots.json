@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "id": "calemicrime_plots_to_cplots",
+  "version": 1,
+  "required_mods": [
+    "cplots"
+  ],
+  "strict": true,
+  "description": "Move original plot protection, rent and weighted mine generators to CPlots.",
+  "rules": [
+    {
+      "from": "calemicrime:region_protector",
+      "to": "cplots:region_protector",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "calemicrime:rent_acceptor",
+      "to": "cplots:rent_acceptor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    },
+    {
+      "from": "calemicrime:mine_generator",
+      "to": "cplots:mine_generator",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    }
+  ]
+}

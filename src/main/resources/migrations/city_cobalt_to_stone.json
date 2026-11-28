@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "id": "city_cobalt_to_stone",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "description": "Approved cobalt ore removal to stone. Mine generator refill converter already maps every TConstruct refill stack to stone preserving counts and slots.",
+  "rules": [{
+    "from": "tconstruct:cobalt_ore",
+    "to": "minecraft:stone",
+    "action": "migrate",
+    "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+  }]
+}

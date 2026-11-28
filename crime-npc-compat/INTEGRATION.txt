@@ -1,0 +1,90 @@
+Permanent CrimeAdditions integration (1.0.16)
+===================================
+The normal CrimeAdditions source/build includes src/main/java/com/ashley/
+crimeadditions/compat and crimeadditions.flashnpcs.mixins.json. The metadata
+template retains every existing entry and registers the NPC mixins once:
+
+[[mixins]]
+config="crimeadditions.flashnpcs.mixins.json"
+
+Compile with Java 21 and the NeoForge 1.21.1 mappings. Compile-only dependencies
+are the exact installed CustomNPCs port and FTB Quests/Teams/Library APIs; they
+are not bundled or made required mod dependencies. Client subscribers are
+Dist.CLIENT only, native linkage lives inside guarded inner classes, and the
+mixin plugin rejects its native target when CustomNPCs is absent. The optional
+absence server and client tests verify this build with both CustomNPCs and
+BlockMigrator absent. The FTB conditional path stays on its current dialogue if FTB is absent.
+
+The supplied build.gradle crimeNpc source set is used for isolated validation;
+these permanent classes are packaged only in the normal CrimeAdditions JAR.
+Release artifacts exclude npcVerification/npcOptional test classes and all
+third-party mod JARs. No private skin images are embedded in either mod JAR.
+
+Store the recovered flashnpc-skins folder in the server's WORLD directory.
+CrimeAdditions 1.0.16 validates and sends all archived images on login. Both
+server and clients need the new JAR; no client skin folder is required.
+Server-supplied textures are held in memory and cleared on disconnect. The
+old local client archive remains supported if no server archive is installed.
+This skin distribution works after BlockMigrator is removed.
+
+Compatibility is opt-in via the persisted crimeadditions:flashnpc marker.
+Native data stores identity/appearance/equipment/trader subset and native
+dialogue IDs. The marker stores byte-preserved original fields, complete
+function graph, converted full trades, approved omissions and recovery refs.
+Runtime origin counters/origin are separate from the immutable source record.
+
+Actual implementation differences requiring the bridge:
+* Native trade UI cannot represent three inputs and three outputs. The bridge
+  validates component equality and atomically reserves the full combined cost.
+* Dialogue functions, conditional task/quest branches, history, colors and
+  literal name macros differ from the installed native engine.
+* FTB's current editor predicate rejects a console identity: only quest-complete
+  execution adds the player identity to the silent permission-4 server command
+  source. Server coordinates/dimension remain unchanged; player privileges are
+  never raised. Other source command types use the normal silent console.
+* The source has just an 8-block look-at-player goal. Native movement/combat
+  goals are removed; actual native pose animation is explicitly synchronized.
+  Native travel's 0.5 step-height reset is overridden with the source 0.6.
+* Source hitboxes, damage eligibility, special hurt/fall/death sounds and vanilla
+  equipment death drops require opt-in native mixins. Source NPCs do not respawn.
+* Server-delivered skins (and optional local archives) are hash-validated and registered as owned dynamic
+  textures. An optional client renderer mixin selects them only for marked
+  migrated NPCs; existing native URL caches are never rewritten. The installed
+  native legacy-skin conversion API handles 64x32 skins. Seven fallback NPCs use the original user's
+  Minecraft 1.18.2 Steve pixels, supplied privately outside either mod JAR.
+* Native spawn packets carry only the two source pose flags needed for client
+  hitbox geometry, rather than the complete private recovery graph.
+* The installed native dialogue packet carries only entity/dialog IDs and loads
+  a shared definition on the client. A guarded CrimeAdditions clientbound packet
+  supplies the per-player native dialogue copy with full history, RGB and literal
+  player/NPC substitutions. Native IDs, option packets and server validation stay
+  in use. Both server and clients require this patch.
+* The installed option handler closes the GUI when its option event is canceled.
+  A marked-NPC-only packet mixin routes native option packets through the source
+  session checks before that close path. UUID, native dialogue ID, dimension,
+  distance and option bounds are validated; accepted actions consume the session.
+
+No functionality was placed in CEconomy or CPlots. Removing BlockMigrator does
+not remove or disable this CrimeAdditions compatibility code.
+
+Marked NPCs consume precise and generic right-clicks on client/server.
+Active sessions ignore duplicate packets. Negative Escape options retain the
+native validated close path, so the next click starts a fresh conversation.
+
+The client GUI item and button decoders use the connected client's registry.
+The installed native port's server singleton is null on multiplayer clients.
+Off-hand interactions are consumed without reopening the native trader.
+Trade sessions track the actual menu container and are created after menu
+opening, so closing an old menu cannot erase the new session. Closed/stale
+sessions are removed and the next click can reopen the source interaction.
+Both Luts retain their saved dialogue choices and teleport commands. NPCs
+with no usable trades open no trade menu. Right-clicks remain consumed to
+prevent the native empty trader from opening through a fallback event.
+
+1.0.16 includes permanent LegacyCatwalks registration in CrimeAdditions and
+source-coordinate geometry repairs in BlockMigrator 1.0.48. Both client and
+server need CrimeAdditions 1.0.16. Create Deco supplies the referenced textures.
+The old bottom/cardinal properties are retained; modern Create Deco catwalks
+are not changed by the conditional legacy-state mappings.
+Hank's empty placed skin is recovered once from the archived named Hank
+template. The original source remains untouched and skin edits are preserved.

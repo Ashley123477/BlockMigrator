@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "city_direct_framed_gate_1_0_6",
+  "version": 1,
+  "required_mods": ["framedblocks"],
+  "strict": true,
+  "rules": [
+    {"from": "framedblocks:framed_gate_door", "to": "framedblocks:framed_gate", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "FramedGateBlock in 5.11.5 and 10.6.2: single-cell hinged panel, facing/hinge/open/powered retained. Camouflage and flags converted by FramedBlocksMigration."}}
+  ]
+}

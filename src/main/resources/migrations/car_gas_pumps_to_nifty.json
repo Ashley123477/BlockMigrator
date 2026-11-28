@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "id": "car_gas_pumps_to_nifty",
+  "version": 1,
+  "required_mods": ["nifty"],
+  "strict": true,
+  "rules": [
+    {
+      "from": "car:gas_station",
+      "to": "nifty:gas_pump",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {"auto_preserve": true},
+      "metadata": {"evidence": "User requested all legacy Car pumps use Nifty. Preserve horizontal facing; one two-block-tall Nifty model at the old base. Archive legacy block entity data; use native Nifty behavior."}
+    },
+    {
+      "from": "car:gas_station_top",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {"evidence": "The Nifty pump is a single block with a tall model. Remove the legacy upper half to avoid a second stacked pump."}
+    }
+  ]
+}

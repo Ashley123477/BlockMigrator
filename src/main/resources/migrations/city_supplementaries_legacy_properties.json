@@ -1,0 +1,220 @@
+{
+  "format_version": 1,
+  "id": "city_supplementaries_legacy_properties",
+  "version": 1,
+  "required_mods": [
+    "supplementaries"
+  ],
+  "strict": true,
+  "description": "Preserve legacy flower-box mounting, faucet connections, globe power and pedestal item presence.",
+  "rules": [
+    {
+      "to": "supplementaries:flower_box",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "floor": "true"
+      },
+      "properties": {
+        "remove": [
+          "floor"
+        ],
+        "defaults": {
+          "face": "floor"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "supplementaries:flower_box"
+    },
+    {
+      "to": "supplementaries:flower_box",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "floor": "false"
+      },
+      "properties": {
+        "remove": [
+          "floor"
+        ],
+        "defaults": {
+          "face": "wall"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true
+      },
+      "from": "supplementaries:flower_box"
+    },
+    {
+      "from": "supplementaries:faucet",
+      "to": "supplementaries:faucet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "has_jar": "true"
+      },
+      "properties": {
+        "remove": [
+          "has_jar"
+        ],
+        "defaults": {
+          "connected": "true"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Old and current updateShape compute this boolean with canConnect on the block below; HAS_JAR was renamed CONNECTED."
+      }
+    },
+    {
+      "from": "supplementaries:faucet",
+      "to": "supplementaries:faucet",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "has_jar": "false"
+      },
+      "properties": {
+        "remove": [
+          "has_jar"
+        ],
+        "defaults": {
+          "connected": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Old and current updateShape compute this boolean with canConnect on the block below; HAS_JAR was renamed CONNECTED."
+      }
+    },
+    {
+      "from": "supplementaries:globe",
+      "to": "supplementaries:globe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "triggered": "true"
+      },
+      "properties": {
+        "remove": [
+          "triggered"
+        ],
+        "defaults": {
+          "powered": "true"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Both versions use this boolean as the previous neighbor redstone signal in updatePower."
+      }
+    },
+    {
+      "from": "supplementaries:globe",
+      "to": "supplementaries:globe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "triggered": "false"
+      },
+      "properties": {
+        "remove": [
+          "triggered"
+        ],
+        "defaults": {
+          "powered": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Both versions use this boolean as the previous neighbor redstone signal in updatePower."
+      }
+    },
+    {
+      "from": "supplementaries:globe_sepia",
+      "to": "supplementaries:globe_sepia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "triggered": "true"
+      },
+      "properties": {
+        "remove": [
+          "triggered"
+        ],
+        "defaults": {
+          "powered": "true"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Both versions use this boolean as the previous neighbor redstone signal in updatePower."
+      }
+    },
+    {
+      "from": "supplementaries:globe_sepia",
+      "to": "supplementaries:globe_sepia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "triggered": "false"
+      },
+      "properties": {
+        "remove": [
+          "triggered"
+        ],
+        "defaults": {
+          "powered": "false"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Both versions use this boolean as the previous neighbor redstone signal in updatePower."
+      }
+    },
+    {
+      "from": "supplementaries:pedestal",
+      "to": "supplementaries:pedestal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "has_item": "true"
+      },
+      "properties": {
+        "remove": [
+          "has_item"
+        ],
+        "defaults": {
+          "item_status": "full"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Preserve saved item presence; modern getStatus returns FULL for any item. New obstruction status NONE remains native neighbor-update behavior."
+      }
+    },
+    {
+      "from": "supplementaries:pedestal",
+      "to": "supplementaries:pedestal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "when": {
+        "has_item": "false"
+      },
+      "properties": {
+        "remove": [
+          "has_item"
+        ],
+        "defaults": {
+          "item_status": "empty"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "evidence": "Preserve saved item presence; modern getStatus returns FULL for any item. New obstruction status NONE remains native neighbor-update behavior."
+      }
+    }
+  ]
+}

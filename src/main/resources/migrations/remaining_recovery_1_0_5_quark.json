@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_quark",
+  "version": 1,
+  "required_mods": [
+    "quark"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "dustrial_decor:industrial_iron_pillar",
+      "to": "quark:iron_pillar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Closest installed material and shape; pillar axis and stair shape preserved. Chain loses gold colour."
+      }
+    },
+    {
+      "from": "dustrial_decor:bolted_industrial_iron_block",
+      "to": "quark:iron_plate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Closest installed material and shape; pillar axis and stair shape preserved. Chain loses gold colour."
+      }
+    },
+    {
+      "from": "dustrial_decor:bolted_industrial_iron_stairs",
+      "to": "quark:iron_plate_stairs",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Closest installed material and shape; pillar axis and stair shape preserved. Chain loses gold colour."
+      }
+    }
+  ]
+}

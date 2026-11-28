@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "url_replacements": {
+    "https://ashley123477.github.io/EtchedSongs/find_way_home_x_gypsy_woman.ogg": "https://audio.ckorganizedcrime.com/audio/findmywayhome.ogg",
+    "https://ashley123477.github.io/EtchedSongs/in_da_club.ogg": "https://audio.ckorganizedcrime.com/audio/indaclub.ogg",
+    "https://soundcloud.com/ice-cube/you-can-do-it-feat-mack-10-and": "https://audio.ckorganizedcrime.com/audio/youcandoit.ogg",
+    "https://ashley123477.github.io/EtchedSongs/insane_in_the_brain.ogg": "https://audio.ckorganizedcrime.com/audio/insaneinthebrain.ogg",
+    "https://ashley123477.github.io/EtchedSongs/heads_high.ogg": "https://audio.ckorganizedcrime.com/audio/headshigh.ogg",
+    "https://ashley123477.github.io/EtchedSongs/murder_she_wrote.ogg": "https://audio.ckorganizedcrime.com/audio/murdershewrote.ogg",
+    "https://ashley123477.github.io/EtchedSongs/i_got_your_money.ogg": "https://audio.ckorganizedcrime.com/audio/igotyourmoney.ogg",
+    "https://soundcloud.com/fatjoeofficial/fat-joe-whats-luv-feat-ja-rule": "https://audio.ckorganizedcrime.com/audio/whatsluv.ogg",
+    "https://ashley123477.github.io/EtchedSongs/maple_leaf_rag.ogg": "https://audio.ckorganizedcrime.com/audio/mapleleafrag.ogg",
+    "https://soundcloud.com/7obu/candyland": "https://audio.ckorganizedcrime.com/audio/tobucandyland.ogg",
+    "https://soundcloud.com/rick-astley-official/never-gonna-give-you-up-4": "https://audio.ckorganizedcrime.com/audio/nevergonnagiveyouup.ogg",
+    "https://cdn.discordapp.com/attachments/118115126694903813/1027800067446407198/Rick_Astley_-_Never_Gonna_Give_You_Up.mp3": "https://audio.ckorganizedcrime.com/audio/nevergonnagiveyouup.ogg",
+    "https://soundcloud.com/wearemako/beam-original-mix": "https://audio.ckorganizedcrime.com/audio/beam.ogg",
+    "https://soundcloud.com/smash-mouth-official/all-star-album-version": "https://audio.ckorganizedcrime.com/audio/allstar.ogg",
+    "https://cdn.discordapp.com/attachments/118115126694903813/1027800588567724083/Smash_Mouth_-_All_Star.mp3": "https://audio.ckorganizedcrime.com/audio/allstar.ogg",
+    "https://soundcloud.com/elfing/grand-theft-auto-san-andreas": "https://audio.ckorganizedcrime.com/audio/sanandreas.ogg",
+    "https://soundcloud.com/toto-official/africa-7": "https://audio.ckorganizedcrime.com/audio/africa.ogg",
+    "https://cdn.discordapp.com/attachments/118115126694903813/1027799364187463720/Toto_-_Africa.mp3": "https://audio.ckorganizedcrime.com/audio/africa.ogg",
+    "https://soundcloud.com/user-681426033/title-screen-pokemon-lets-go-pikachu-eevee-music": "https://audio.ckorganizedcrime.com/audio/pokemon.ogg",
+    "https://soundcloud.com/calvinharris/summer": "https://audio.ckorganizedcrime.com/audio/chsummer.ogg",
+    "https://cdn.discordapp.com/attachments/118115126694903813/1027800882999476274/Calvin_Harris_-_Summer.mp3": "https://audio.ckorganizedcrime.com/audio/chsummer.ogg",
+    "https://soundcloud.com/toby-radiation-fox/100-megalovania": "https://audio.ckorganizedcrime.com/audio/megalovania.ogg",
+    "https://soundcloud.com/ween/ocean-man": "https://audio.ckorganizedcrime.com/audio/oceanman.ogg",
+    "https://soundcloud.com/mraltik/captainsparklez-revenge": "https://audio.ckorganizedcrime.com/audio/revenge.ogg",
+    "https://soundcloud.com/owlcityofficial/fireflies": "https://audio.ckorganizedcrime.com/audio/fireflies.ogg",
+    "https://soundcloud.com/bryce-yancey-400845188/wild-wild-west": "https://audio.ckorganizedcrime.com/audio/wildwildwest.ogg",
+    "https://soundcloud.com/ambinaturesounds/summer-morning-water-stream": "https://audio.ckorganizedcrime.com/audio/summerforestambience.ogg",
+    "https://ashley123477.github.io/EtchedSongs/dueling_banjos.ogg": "https://audio.ckorganizedcrime.com/audio/duelingbanjos.ogg",
+    "https://soundcloud.com/bandolero-bluegrass/duealing-banjos": "https://audio.ckorganizedcrime.com/audio/duelingbanjos.ogg",
+    "https://soundcloud.com/soundsofnaturewhitenoisesoundeffects/bird-sounds-morning-birds-for": "https://audio.ckorganizedcrime.com/audio/birdsounds.ogg",
+    "https://cdn.discordapp.com/attachments/180041544311504897/1116829652137283654/Cotton_Eye_Joe.mp3": "https://audio.ckorganizedcrime.com/audio/cottoneyejoe.ogg",
+    "https://cdn.discordapp.com/attachments/180041544311504897/1116828739389628527/Foggy_Mountain_Breakdown.mp3": "https://audio.ckorganizedcrime.com/audio/foggymountainbreakdown.ogg",
+    "https://ashley123477.github.io/EtchedSongs/foggy_mountain_breakdown.ogg": "https://audio.ckorganizedcrime.com/audio/foggymountainbreakdown.ogg",
+    "https://cdn.discordapp.com/attachments/180041544311504897/1116827820061106338/Dooley.mp3": "https://audio.ckorganizedcrime.com/audio/dooley.ogg",
+    "https://ashley123477.github.io/EtchedSongs/dooley.ogg": "https://audio.ckorganizedcrime.com/audio/dooley.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/elegant-sweaters-and-coffee": "https://audio.ckorganizedcrime.com/audio/elegentsweaters.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/fabulous-music-for-autumn": "https://audio.ckorganizedcrime.com/audio/fabulousmusicforautumnleaves.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/marvellous-autumn-leaves": "https://audio.ckorganizedcrime.com/audio/marvellousautumnleaves.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/mind-blowing-cool-autumn": "https://audio.ckorganizedcrime.com/audio/mindblowingcoolautumn.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/opulent-ambiance-for-autumn": "https://audio.ckorganizedcrime.com/audio/opulentambianceforautumnleaves.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/saxophone-bossa-soundtrack-3": "https://audio.ckorganizedcrime.com/audio/saxophonebossasoundtrackforsweatersandcoffee.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/paradise-like-moods-for": "https://audio.ckorganizedcrime.com/audio/paradiselikemoodsforsweatersandcoffee.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/scintillating-backdrops-for": "https://audio.ckorganizedcrime.com/audio/scintillatingbackdropsforsweatersandcoffee.ogg",
+    "https://soundcloud.com/hotellobbymusic-sc/sumptuous-ambience-for-october": "https://audio.ckorganizedcrime.com/audio/sumptuousambienceforoctoberheaven.ogg",
+    "https://ashley123477.github.io/EtchedSongs/strut.ogg": "https://audio.ckorganizedcrime.com/audio/strut.ogg",
+    "https://soundcloud.com/virtual-mage/wave-mage-breaking-the-dream-lucid-dream-edit": "https://audio.ckorganizedcrime.com/audio/breakingthedream.ogg",
+    "https://ashley123477.github.io/EtchedSongs/bluelight_specials.ogg": "https://audio.ckorganizedcrime.com/audio/bluelightspecials.ogg",
+    "https://ashley123477.github.io/EtchedSongs/bargain_loop.ogg": "https://audio.ckorganizedcrime.com/audio/bargainloop.ogg",
+    "https://ashley123477.github.io/EtchedSongs/visitor_centre.ogg": "https://audio.ckorganizedcrime.com/audio/visitorcentre.ogg",
+    "https://ashley123477.github.io/EtchedSongs/moondust.ogg": "https://audio.ckorganizedcrime.com/audio/moondust.ogg",
+    "https://soundcloud.com/wolfensteinosxofficial/alone-in-the-mall": "https://audio.ckorganizedcrime.com/audio/aloneinthemall.ogg",
+    "https://ashley123477.github.io/EtchedSongs/alone.ogg": "https://audio.ckorganizedcrime.com/audio/alone.ogg"
+  },
+  "removals": [
+    {
+      "dimension": "minecraft:overworld",
+      "position": [
+        -523,
+        104,
+        -614
+      ],
+      "holder": "etched:album_jukebox",
+      "url": "https://soundcloud.com/user-415241732/cave-sounds",
+      "scope": "disc-only"
+    }
+  ],
+  "preserved_safe": {
+    "position": [
+      -619,
+      103,
+      -614
+    ],
+    "policy": "Preserve all nine Wild Wild West albums and cover records"
+  }
+}

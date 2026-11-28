@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_supplementaries",
+  "version": 1,
+  "required_mods": [
+    "amendments"
+  ],
+  "strict": true,
+  "description": "Native Amendments wall lantern legacy recovery, with nested lantern ID conversion and runtime variant preflight.",
+  "rules": [
+    {
+      "to": "amendments:wall_lantern",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "supplementaries:wall_lantern"
+    }
+  ]
+}

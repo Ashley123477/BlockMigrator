@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "id": "city_dustrial_metal",
+  "version": 1,
+  "required_mods": [
+    "immersiveengineering",
+    "createdeco",
+    "architects_palette",
+    "chipped",
+    "immersive_engineer_decor_controls_tool_reforged"
+  ],
+  "strict": true,
+  "description": "Shape-compatible metal/wood alternatives. Steel hatches lose rust, cardboard becomes wood. Fence boolean connections become wall none/low.",
+  "rules": [
+    {
+      "to": "immersiveengineering:steel_door",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:sheet_metal_door"
+    },
+    {
+      "to": "immersiveengineering:steel_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:sheet_metal_trapdoor"
+    },
+    {
+      "to": "immersiveengineering:steel_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:rusty_sheet_metal_trapdoor"
+    },
+    {
+      "to": "immersiveengineering:steel_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:rusty_iron_trapdoor"
+    },
+    {
+      "to": "chipped:solid_oak_trapdoor",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:cardboard_trapdoor"
+    },
+    {
+      "to": "architects_palette:tread_plate_vertical_slab",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:sheet_metal_plating_vertical_slab"
+    },
+    {
+      "to": "immersive_engineer_decor_controls_tool_reforged:steel_mesh_fence",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:chain_link_fence",
+      "properties": {
+        "values": {
+          "north": {
+            "false": "none",
+            "true": "low"
+          },
+          "east": {
+            "false": "none",
+            "true": "low"
+          },
+          "south": {
+            "false": "none",
+            "true": "low"
+          },
+          "west": {
+            "false": "none",
+            "true": "low"
+          }
+        },
+        "defaults": {
+          "up": "true"
+        }
+      }
+    }
+  ]
+}

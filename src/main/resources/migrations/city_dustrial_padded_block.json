@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "city_dustrial_padded_block",
+  "version": 1,
+  "required_mods": [
+    "chipped"
+  ],
+  "strict": true,
+  "description": "Pale quilted full cube; appearance changes from aqua panels to white quilting.",
+  "rules": [
+    {
+      "to": "chipped:harsh_quilted_white_wool",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "from": "dustrial_decor:mini_padded_block"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "id": "city_remaining_tconstruct_retirements",
+  "version": 1,
+  "required_mods": [],
+  "strict": true,
+  "rules": [
+    {
+      "from": "tconstruct:part_builder",
+      "to": "minecraft:air",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:bloodshroom_button",
+      "to": "minecraft:crimson_button",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:blood_slime",
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:sky_slime",
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:ichor_slime",
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    },
+    {
+      "from": "tconstruct:ender_slime",
+      "to": "minecraft:stone",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    }
+  ]
+}

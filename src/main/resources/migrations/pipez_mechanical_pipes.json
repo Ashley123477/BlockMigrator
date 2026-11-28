@@ -1,0 +1,5 @@
+{
+  "format_version":1,"id":"pipez_mechanical_pipes","version":1,"required_mods":["mekanism"],"strict":true,
+  "rules":[{"from":"pipez:fluid_pipe","to":"mekanism:advanced_mechanical_pipe","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE",
+  "metadata":{"evidence":"Five saved endpoints have advanced upgrades, downward extraction, no disconnections/filters. Advanced Mechanical Pipe selected for entire connected run; throughput differs."}}]
+}

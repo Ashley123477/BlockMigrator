@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "id": "city_direct_cfm_1_0_6",
+  "version": 1,
+  "required_mods": ["nfm"],
+  "strict": true,
+  "rules": [
+    {"from": "cfm:diorite_coffee_table", "to": "nfm:diorite_coffee_table", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "Same furniture and connection/tall variant schema in supplied CFM/NFM jars."}},
+    {"from": "cfm:andesite_chair", "to": "nfm:andesite_chair", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "Same material, shape and facing in supplied CFM/NFM jars."}},
+    {"from": "cfm:stone_table", "to": "nfm:stone_table", "action": "migrate", "migration_class": "SAFE_AUTO", "metadata": {"evidence": "Same furniture and connection variants in supplied CFM/NFM jars."}}
+  ]
+}

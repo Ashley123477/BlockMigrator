@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "id": "thermal_oil_sands_to_crimeadditions",
+  "version": 1,
+  "required_mods": ["crimeadditions"],
+  "strict": true,
+  "description": "Preserve Thermal oil sands using the registered CrimeAdditions replacements.",
+  "rules": [
+    {"from":"thermal:oil_sand","to":"crimeadditions:oil_sand","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE"},
+    {"from":"thermal:oil_red_sand","to":"crimeadditions:oil_red_sand","action":"migrate","migration_class":"SAFE_AUTO_VISUAL_CHANGE"}
+  ]
+}

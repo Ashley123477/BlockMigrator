@@ -1,0 +1,1740 @@
+{
+  "format_version": 1,
+  "id": "city_framed_inner_prism",
+  "version": 2,
+  "required_mods": [
+    "framedblocks"
+  ],
+  "strict": true,
+  "description": "All legacy prism facing+axis/orientation pairs merged into modern enum properties. Regular shapes retain IDs; inner shapes use elevated variants. Existing camouflage is preserved.",
+  "rules": [
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "up_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "up_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "down_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "down_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "north_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "north_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "south_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "south_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "east_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "east_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "west_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_prism",
+      "to": "framedblocks:framed_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "west_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "up_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "up_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "down_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "down_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "north_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "north_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "axis": "x"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "south_x"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "south_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "east_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "east_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "axis": "y"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "west_y"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_prism",
+      "to": "framedblocks:framed_elevated_inner_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "axis": "z"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "axis"
+        ],
+        "defaults": {
+          "facing_axis": "west_z"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_sloped_prism",
+      "to": "framedblocks:framed_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "up",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "up_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "down",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "down_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "north",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "north_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "east"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_east"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "south",
+        "orientation": "west"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "south_west"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "east",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "east_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "up"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_up"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "down"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_down"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "north"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_north"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    },
+    {
+      "from": "framedblocks:framed_inner_sloped_prism",
+      "to": "framedblocks:framed_elevated_inner_sloped_prism",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "when": {
+        "facing": "west",
+        "orientation": "south"
+      },
+      "properties": {
+        "auto_preserve": true,
+        "remove": [
+          "facing",
+          "orientation"
+        ],
+        "defaults": {
+          "facing_dir": "west_south"
+        }
+      },
+      "metadata": {
+        "allow_existing_source": true,
+        "source_schema": "Minecraft 1.18.2 legacy properties only"
+      }
+    }
+  ]
+}

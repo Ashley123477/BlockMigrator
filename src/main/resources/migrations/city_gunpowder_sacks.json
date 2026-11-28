@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "id": "city_gunpowder_sacks",
+  "version": 1,
+  "required_mods": [
+    "quark"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "thermal:gunpowder_block",
+      "to": "quark:gunpowder_sack",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "properties": {
+        "auto_preserve": true
+      }
+    }
+  ]
+}

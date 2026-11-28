@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "id": "ae2_quartz_to_crimeadditions",
+  "version": 1,
+  "required_mods": ["crimeadditions"],
+  "strict": true,
+  "rules": [
+    {
+      "from": "ae2:quartz_ore",
+      "to": "crimeadditions:certus_quartz_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE"
+    }
+  ]
+}

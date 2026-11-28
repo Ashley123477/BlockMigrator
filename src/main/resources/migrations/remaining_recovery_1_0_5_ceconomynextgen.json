@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "id": "remaining_recovery_1_0_5_ceconomynextgen",
+  "version": 1,
+  "required_mods": [
+    "ceconomy"
+  ],
+  "strict": true,
+  "rules": [
+    {
+      "from": "calemieconomy:raritanium_ore",
+      "to": "ceconomy:raritanium_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Same material in replacement economy mod."
+      }
+    },
+    {
+      "from": "calemieconomy:raritanium_ore_deepslate",
+      "to": "ceconomy:deepslate_raritanium_ore",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Same material and deepslate host."
+      }
+    }
+  ]
+}

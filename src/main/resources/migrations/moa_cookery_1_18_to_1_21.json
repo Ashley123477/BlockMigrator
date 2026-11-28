@@ -1,0 +1,1407 @@
+{
+  "format_version": 1,
+  "id": "moa_cookery_1_18_to_1_21",
+  "version": 1,
+  "required_mods": [
+    "moa_cookery"
+  ],
+  "strict": true,
+  "description": "Verified local jar migration; substitutions are marked SAFE_AUTO_VISUAL_CHANGE.",
+  "rules": [
+    {
+      "to": "moa_cookery:ala_abedul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aabedul"
+    },
+    {
+      "to": "moa_cookery:ala_abedul_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aabedulsc"
+    },
+    {
+      "to": "moa_cookery:ala_abeto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:aabeto"
+    },
+    {
+      "to": "moa_cookery:ala_abeto_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:aabetosc"
+    },
+    {
+      "to": "moa_cookery:ala_acacia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aacacia"
+    },
+    {
+      "to": "moa_cookery:ala_acacia_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aacaciasc"
+    },
+    {
+      "to": "moa_cookery:ala_carmesi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:acarmesi"
+    },
+    {
+      "to": "moa_cookery:ala_carmesi_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:acarmesisc"
+    },
+    {
+      "to": "moa_cookery:ala_distorsionado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:adistorsionado"
+    },
+    {
+      "to": "moa_cookery:ala_distorsionado_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:adistorsionadosc"
+    },
+    {
+      "to": "moa_cookery:ala_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:ajungla"
+    },
+    {
+      "to": "moa_cookery:ala_jungla_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:ajunglasc"
+    },
+    {
+      "to": "moa_cookery:ala_mangle",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:amangle"
+    },
+    {
+      "to": "moa_cookery:ala_mangle_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:amanglesc"
+    },
+    {
+      "to": "moa_cookery:ala_roble",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aroble"
+    },
+    {
+      "to": "moa_cookery:ala_roble_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:arobleosc"
+    },
+    {
+      "to": "moa_cookery:ala_roble_osc_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:arobleoscsc"
+    },
+    {
+      "to": "moa_cookery:ala_roble_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:aroblesc"
+    },
+    {
+      "to": "moa_cookery:bandeja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:bandeja"
+    },
+    {
+      "to": "moa_cookery:bandeja_galletas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:bandejadegalletas"
+    },
+    {
+      "to": "moa_cookery:barrica",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:barrica"
+    },
+    {
+      "to": "moa_cookery:barril",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:barril"
+    },
+    {
+      "to": "moa_cookery:barril_acostado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:barrilacostado"
+    },
+    {
+      "to": "moa_cookery:barril_betabeles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:barrilbetabel"
+    },
+    {
+      "to": "moa_cookery:barril",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilcerrado"
+    },
+    {
+      "to": "moa_cookery:barril_manzanas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilmanzana"
+    },
+    {
+      "to": "moa_cookery:barril_manzanas_doradas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilmanzanadorada"
+    },
+    {
+      "to": "moa_cookery:barril_papas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilpapa"
+    },
+    {
+      "to": "moa_cookery:barril_zanahorias",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilzanahoria"
+    },
+    {
+      "to": "moa_cookery:barril_zanahorias_doradas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:barrilzanahoriadorada"
+    },
+    {
+      "to": "moa_cookery:betabel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:betabel"
+    },
+    {
+      "to": "moa_cookery:betabel_cortado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:betabelcortado"
+    },
+    {
+      "to": "moa_cookery:bolsa_semillas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:bolsadesemillas"
+    },
+    {
+      "to": "moa_cookery:botella_leche",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:botelladeleche"
+    },
+    {
+      "to": "moa_cookery:botella_tequila",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:botelladetequila"
+    },
+    {
+      "to": "moa_cookery:botella_vino",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:botelladevino"
+    },
+    {
+      "to": "moa_cookery:caj_abedul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cabedul"
+    },
+    {
+      "to": "moa_cookery:caj_abedul_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cabedulsc"
+    },
+    {
+      "to": "moa_cookery:caj_abeto_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cabetosc"
+    },
+    {
+      "to": "moa_cookery:caj_acacia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cacacia"
+    },
+    {
+      "to": "moa_cookery:caj_acacia_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cacaciasc"
+    },
+    {
+      "to": "moa_cookery:cafetera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:cafetera"
+    },
+    {
+      "to": "moa_cookery:pizza_caja",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:cajadepizza"
+    },
+    {
+      "to": "moa_cookery:pizza_caja_abierta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:cajadepizzaabierta"
+    },
+    {
+      "to": "moa_cookery:pizza_cajas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:cajasdepizza"
+    },
+    {
+      "to": "moa_cookery:calabaza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:calabaza"
+    },
+    {
+      "to": "moa_cookery:caj_carmesi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:ccarmesi"
+    },
+    {
+      "to": "moa_cookery:caj_carmesi_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:ccarmesisc"
+    },
+    {
+      "to": "moa_cookery:caj_distorsionado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cdistorsionado"
+    },
+    {
+      "to": "moa_cookery:caj_distorsionado_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cdistorsionadosc"
+    },
+    {
+      "to": "moa_cookery:cesta_picnic",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cestadepicnic"
+    },
+    {
+      "to": "moa_cookery:caj_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cjungla"
+    },
+    {
+      "to": "moa_cookery:caj_jungla_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cjunglasc"
+    },
+    {
+      "to": "moa_cookery:caj_mangle_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:cmanglesc"
+    },
+    {
+      "to": "moa_cookery:copa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:copa"
+    },
+    {
+      "to": "moa_cookery:copa_vino",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:copadevino"
+    },
+    {
+      "to": "moa_cookery:caj_roble_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:crobleosc"
+    },
+    {
+      "to": "moa_cookery:caj_roble_osc_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:crobleoscuro_sc"
+    },
+    {
+      "to": "moa_cookery:caj_roble_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:croblesc"
+    },
+    {
+      "to": "moa_cookery:caj_abeto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:c_abeto"
+    },
+    {
+      "to": "moa_cookery:caj_mangle",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:c_mangle"
+    },
+    {
+      "to": "moa_cookery:caj_roble",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:c_roble"
+    },
+    {
+      "to": "moa_cookery:donas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:donas"
+    },
+    {
+      "to": "moa_cookery:escurridor_platos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:escurridordeplatos"
+    },
+    {
+      "to": "moa_cookery:estufa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:estufa"
+    },
+    {
+      "to": "moa_cookery:estufa_abierta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:estufaabierta"
+    },
+    {
+      "to": "moa_cookery:estufa_pay",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:estufapay"
+    },
+    {
+      "to": "moa_cookery:fre_abedul",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fabedul"
+    },
+    {
+      "to": "moa_cookery:fre_abedul_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fabedulsc"
+    },
+    {
+      "to": "moa_cookery:fre_abeto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fabeto"
+    },
+    {
+      "to": "moa_cookery:fre_abeto_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fabetosc"
+    },
+    {
+      "to": "moa_cookery:fre_acacia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:facacia"
+    },
+    {
+      "to": "moa_cookery:fre_acacia_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:facaciasc"
+    },
+    {
+      "to": "moa_cookery:fre_carmesi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fcarmesi"
+    },
+    {
+      "to": "moa_cookery:fre_carmesi_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fcarmesisc"
+    },
+    {
+      "to": "moa_cookery:fre_distorsionado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fdistorsionado"
+    },
+    {
+      "to": "moa_cookery:fre_distorsionado_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fdistorsionadosc"
+    },
+    {
+      "to": "moa_cookery:fideos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:fideos"
+    },
+    {
+      "to": "moa_cookery:fre_jungla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fjungla"
+    },
+    {
+      "to": "moa_cookery:fre_jungla_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fjunglasc"
+    },
+    {
+      "to": "moa_cookery:fre_mangle",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fmangle"
+    },
+    {
+      "to": "moa_cookery:fre_mangle_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:fmanglesc"
+    },
+    {
+      "to": "moa_cookery:frasco",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:frasco"
+    },
+    {
+      "to": "moa_cookery:frasco_azucar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:frascoazucar"
+    },
+    {
+      "to": "moa_cookery:frasco_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:frascocafe"
+    },
+    {
+      "to": "moa_cookery:frasco_galletas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:frascogalletas"
+    },
+    {
+      "to": "moa_cookery:frasco_semillas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:frascosemillas"
+    },
+    {
+      "to": "moa_cookery:fre_roble",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:froble"
+    },
+    {
+      "to": "moa_cookery:fre_roble_osc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:frobleosc"
+    },
+    {
+      "to": "moa_cookery:fre_roble_osc_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:frobleoscsc"
+    },
+    {
+      "to": "moa_cookery:fre_roble_sc",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:froblesc"
+    },
+    {
+      "to": "moa_cookery:hamburguesa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:hamburguesa"
+    },
+    {
+      "to": "moa_cookery:hongos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:hongos"
+    },
+    {
+      "to": "moa_cookery:hongos_cortados",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:hongoscortados"
+    },
+    {
+      "to": "moa_cookery:hotdog",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:hotdog"
+    },
+    {
+      "to": "moa_cookery:ketchup_mostaza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:ketchupymostaza"
+    },
+    {
+      "to": "moa_cookery:langosta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:langosta"
+    },
+    {
+      "to": "moa_cookery:lata_atun",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:latadeatun"
+    },
+    {
+      "to": "moa_cookery:latas_atun",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:latasdeatun"
+    },
+    {
+      "to": "moa_cookery:licuadora",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:licuadora"
+    },
+    {
+      "to": "moa_cookery:caja_leche",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:litrodeleche"
+    },
+    {
+      "to": "moa_cookery:manzana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:manzana"
+    },
+    {
+      "to": "moa_cookery:manzana_cortada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:manzanacortada"
+    },
+    {
+      "to": "moa_cookery:manzana_dorada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:manzanadorada"
+    },
+    {
+      "to": "moa_cookery:manzana_dorada_cortada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:manzanadoradacortada"
+    },
+    {
+      "to": "moa_cookery:mermelada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:mermelada"
+    },
+    {
+      "to": "moa_cookery:microondas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:microondas"
+    },
+    {
+      "to": "moa_cookery:molcajete",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:molcajete"
+    },
+    {
+      "to": "moa_cookery:olla",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:olla"
+    },
+    {
+      "to": "moa_cookery:olla_sopa_betabel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:ollabetabel"
+    },
+    {
+      "to": "moa_cookery:olla_sopa_conejo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:ollaconejo"
+    },
+    {
+      "to": "moa_cookery:olla_sopa_hongos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:ollahongos"
+    },
+    {
+      "to": "moa_cookery:pan",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:pan"
+    },
+    {
+      "to": "moa_cookery:pan_cortado",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:pancortado"
+    },
+    {
+      "to": "moa_cookery:pan_muerto",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:pandemuerto"
+    },
+    {
+      "to": "moa_cookery:patata",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:papa"
+    },
+    {
+      "to": "moa_cookery:pastel_chocolate",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:pasteldechocolate"
+    },
+    {
+      "to": "moa_cookery:pastel_grande",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:pastelgrande"
+    },
+    {
+      "to": "moa_cookery:pavo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:pavo"
+    },
+    {
+      "to": "moa_cookery:pastel_calabaza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:paydecalabaza"
+    },
+    {
+      "to": "moa_cookery:pay_manzana",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:paydemanzana"
+    },
+    {
+      "to": "moa_cookery:pizza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:pizza"
+    },
+    {
+      "to": "moa_cookery:plato",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:plato"
+    },
+    {
+      "to": "moa_cookery:platos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:platos"
+    },
+    {
+      "to": "moa_cookery:platos_pinzas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:platosypinzas"
+    },
+    {
+      "to": "moa_cookery:queso",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:queso"
+    },
+    {
+      "to": "moa_cookery:refrigerador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:refrigerador"
+    },
+    {
+      "to": "moa_cookery:rodillo_masa",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:rodilloymasa"
+    },
+    {
+      "to": "moa_cookery:sal_pimienta",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "exact_geometry_and_texture_pixels"
+      },
+      "from": "moa_decor_cookery:salypimienta"
+    },
+    {
+      "to": "moa_cookery:sandia",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sandia"
+    },
+    {
+      "to": "moa_cookery:sandwich",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sandwich"
+    },
+    {
+      "to": "moa_cookery:sarten",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sarten"
+    },
+    {
+      "to": "moa_cookery:sarten_huevo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:sartenconhuevo"
+    },
+    {
+      "to": "moa_cookery:sopa_betabel",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sopabetabel"
+    },
+    {
+      "to": "moa_cookery:sopa_conejo",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sopaconejo"
+    },
+    {
+      "to": "moa_cookery:sopa_hongos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sopahongos"
+    },
+    {
+      "to": "moa_cookery:soporte_delantal",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:soportedelantal"
+    },
+    {
+      "to": "moa_cookery:soporte_instrumentos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:soporteinstrumentos"
+    },
+    {
+      "to": "moa_cookery:soporte_tazas",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:soportetazas"
+    },
+    {
+      "to": "moa_cookery:sushi",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:sushi"
+    },
+    {
+      "to": "moa_cookery:tabla_cortar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "unique_display_name"
+      },
+      "from": "moa_decor_cookery:tabladecortar"
+    },
+    {
+      "to": "moa_cookery:tacos",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tacos"
+    },
+    {
+      "to": "moa_cookery:tarro",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tarro"
+    },
+    {
+      "to": "moa_cookery:tarro_cerveza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:tarrodecerveza"
+    },
+    {
+      "to": "moa_cookery:taza",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:taza"
+    },
+    {
+      "to": "moa_cookery:taza_cafe",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO_VISUAL_CHANGE",
+      "metadata": {
+        "evidence": "Reviewed Spanish resource name and English label lineage"
+      },
+      "from": "moa_decor_cookery:tazadecafe"
+    },
+    {
+      "to": "moa_cookery:tazon",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tazon"
+    },
+    {
+      "to": "moa_cookery:tazon_azucar",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tazonazucar"
+    },
+    {
+      "to": "moa_cookery:tetera",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tetera"
+    },
+    {
+      "to": "moa_cookery:tostador",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:tostador"
+    },
+    {
+      "to": "moa_cookery:waffles",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:waffles"
+    },
+    {
+      "to": "moa_cookery:zanahoria",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:zanahoria"
+    },
+    {
+      "to": "moa_cookery:zanahoria_cortada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:zanahoriacortada"
+    },
+    {
+      "to": "moa_cookery:zanahoria_dorada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:zanahoriadorada"
+    },
+    {
+      "to": "moa_cookery:zanahoria_dorada_cortada",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "normalized_resource_name"
+      },
+      "from": "moa_decor_cookery:zanahoriadoradacortada"
+    }
+  ]
+}

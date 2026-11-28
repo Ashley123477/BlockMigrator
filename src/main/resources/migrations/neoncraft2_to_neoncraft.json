@@ -1,0 +1,4812 @@
+{
+  "format_version": 1,
+  "id": "neoncraft2_to_neoncraft",
+  "version": 2,
+  "required_mods": [
+    "crimeadditions"
+  ],
+  "strict": true,
+  "description": "Original Neoncraft2 wall lettering and all eight original palettes, retained by permanent dyeable CrimeAdditions blocks.",
+  "rules": [
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_down",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_down_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_left",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_left_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_right",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_right_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_arrow_up",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_arrow_up_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_a",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_a_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_b",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_b_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_c",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_c_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_d",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_d_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_e",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_e_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_f",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_f_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_g",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_g_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_h",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_h_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_i",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_i_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_j",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_j_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_k",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_k_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_l",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_l_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_m",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_m_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_n",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_n_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_o",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_o_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_p",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_p_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_q",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_q_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_r",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_r_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_s",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_s_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_t",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_t_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_u",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_u_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_v",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_v_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_w",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_w_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_x",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_x_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_y",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_y_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_letter_z",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_letter_z_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_0",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_0_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_1",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_1_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_2",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_2_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_3",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_3_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_4",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_4_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_5",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_5_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_6",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_6_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_7",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_7_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_8",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_8_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_blue",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_green",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_orange",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_pink",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_purple",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_red",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_white",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "to": "crimeadditions:neon_number_9",
+      "action": "migrate",
+      "migration_class": "SAFE_AUTO",
+      "metadata": {
+        "evidence": "Original supplied Neoncraft2 texture bytes and wall plane; distinct source colours retained."
+      },
+      "from": "neoncraft2:wallneon_number_9_yellow",
+      "properties": {
+        "auto_preserve": true,
+        "defaults": {
+          "color": "yellow"
+        }
+      }
+    }
+  ]
+}
